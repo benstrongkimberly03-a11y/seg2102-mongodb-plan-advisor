@@ -2,7 +2,7 @@
 
 **Course:** SEG2102 Database Management Systems, Sunway University (September 2026 semester)
 
-**Group:** Kimberly Benstrong, Cahaya Nagib, Anna Kaleem
+**Group 58:** Kimberly Benstrong, Cahaya Nagib, Anna Kaleem
 
 This repository is a fork of the code released by Tao et al. with their paper:
 
