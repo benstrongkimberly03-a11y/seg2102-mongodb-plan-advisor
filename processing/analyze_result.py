@@ -93,7 +93,7 @@ def generate_visual(mongo_choice_grid,
     plt.figure(num=2, figsize=(12, 10))
 
     cmap_common = colors.ListedColormap(['orange', 'green', 'blue', 'yellow'])
-    cmap_err = copy.copy(plt.cm.get_cmap("Reds"))
+    cmap_err = copy.copy(plt.get_cmap("Reds"))
     cmap_err.set_over('black')
     cmap_err.set_under('green')
 

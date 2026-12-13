@@ -1,0 +1,2337 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261213202300
+Username: TOASTER\User
+RunAs User: TOASTER\User
+Configuration Name: 
+Machine: TOASTER (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 20912
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is run-transcript.txt
+13/12/2026 08:23:06 INFO ========== Experiment Starts ==========
+13/12/2026 08:23:06 INFO db
+13/12/2026 08:23:06 INFO ('db_name', 'experiment0')
+13/12/2026 08:23:06 INFO ('dataset_size', '100000')
+13/12/2026 08:23:06 INFO ('connection_string', 'mongodb://localhost/')
+13/12/2026 08:23:06 INFO visual
+13/12/2026 08:23:06 INFO ('granularity', '50')
+13/12/2026 08:23:06 INFO path
+13/12/2026 08:23:06 INFO ('log_file_path', 'exp.log')
+13/12/2026 08:23:06 INFO ('dataset_dir', 'assets/dataset')
+13/12/2026 08:23:06 INFO ('query_dir', 'assets/query')
+13/12/2026 08:23:06 INFO ('grid_dir', 'intermediate-result/grid')
+13/12/2026 08:23:06 INFO ('fig_dir', 'intermediate-result/fig')
+13/12/2026 08:23:06 INFO ('result_dir', 'processed-result')
+13/12/2026 08:23:06 INFO - Enter function: establish_connection
+13/12/2026 08:23:06 INFO Arguments: 'mongodb://localhost/'
+13/12/2026 08:23:07 INFO Returned: MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True)
+13/12/2026 08:23:07 INFO - End function: establish_connection
+13/12/2026 08:23:07 INFO - Enter function: build_db
+13/12/2026 08:23:07 INFO Arguments: client=MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True),
+ db_name='experiment0', collection_name='uniform', distribution='uniform', dataset_size=100000, dataset_dir='assets/dataset'
+Creating dataset: assets/dataset\uniform_dist.txt...
+13/12/2026 08:23:07 INFO - Enter function: generate_uniform_dataset
+13/12/2026 08:23:07 INFO Arguments: 100000, 'assets/dataset\\uniform_dist.txt'
+13/12/2026 08:23:07 INFO Returned: None
+13/12/2026 08:23:07 INFO - End function: generate_uniform_dataset
+Importing dateset...
+13/12/2026 08:23:07 INFO - Enter function: import_dataset
+13/12/2026 08:23:07 INFO Arguments: Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, c
+onnect=True), 'experiment0'), 'uniform'), 'assets/dataset\\uniform_dist.txt'
+13/12/2026 08:23:07 INFO Returned: None
+13/12/2026 08:23:07 INFO - End function: import_dataset
+13/12/2026 08:23:07 INFO - Enter function: create_indexes
+13/12/2026 08:23:07 INFO Arguments: Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, c
+onnect=True), 'experiment0'), 'uniform')
+13/12/2026 08:23:08 INFO Returned: None
+13/12/2026 08:23:08 INFO - End function: create_indexes
+13/12/2026 08:23:08 INFO Returned: None
+13/12/2026 08:23:08 INFO - End function: build_db
+13/12/2026 08:23:08 INFO ========== Experiment Finished ==========
+[
+  '_id_',
+  'bIdx'
+]
+generated b_i: 34, generating a_i: 38
+generated b_i: 34, generating a_i: 29
+generated b_i: 34, generating a_i: 17
+generated b_i: 34, generating a_i: 36
+a_i: 36, b_i: 34
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.72%
+generating b_i: 38
+generating b_i: 22
+generating b_i: 10
+generating b_i: 31
+generated b_i: 31, generating a_i: 26
+generated b_i: 31, generating a_i: 33
+generated b_i: 31, generating a_i: 17
+generated b_i: 31, generating a_i: 33
+generated b_i: 31, generating a_i: 48
+generated b_i: 31, generating a_i: 44
+generated b_i: 31, generating a_i: 46
+generated b_i: 31, generating a_i: 38
+generated b_i: 31, generating a_i: 29
+a_i: 29, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.76%
+generating b_i: 6
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 1
+generated b_i: 6, generating a_i: 10
+generated b_i: 6, generating a_i: 15
+generated b_i: 6, generating a_i: 22
+generated b_i: 6, generating a_i: 40
+generated b_i: 6, generating a_i: 30
+generated b_i: 6, generating a_i: 0
+generated b_i: 6, generating a_i: 34
+a_i: 34, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.80%
+generating b_i: 38
+generating b_i: 46
+generated b_i: 46, generating a_i: 22
+generated b_i: 46, generating a_i: 25
+generated b_i: 46, generating a_i: 30
+generated b_i: 46, generating a_i: 25
+generated b_i: 46, generating a_i: 44
+generated b_i: 46, generating a_i: 9
+generated b_i: 46, generating a_i: 32
+generated b_i: 46, generating a_i: 3
+generated b_i: 46, generating a_i: 42
+generated b_i: 46, generating a_i: 33
+generated b_i: 46, generating a_i: 16
+a_i: 16, b_i: 46
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.84%
+generating b_i: 47
+generating b_i: 42
+generated b_i: 42, generating a_i: 1
+generated b_i: 42, generating a_i: 49
+generated b_i: 42, generating a_i: 33
+generated b_i: 42, generating a_i: 37
+generated b_i: 42, generating a_i: 32
+a_i: 32, b_i: 42
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.88%
+generating b_i: 21
+generating b_i: 9
+generating b_i: 47
+generating b_i: 1
+generating b_i: 13
+generating b_i: 17
+generating b_i: 28
+generating b_i: 7
+generating b_i: 10
+generating b_i: 28
+generating b_i: 30
+generating b_i: 37
+generating b_i: 23
+generating b_i: 27
+generating b_i: 47
+generating b_i: 1
+generating b_i: 24
+generating b_i: 40
+generated b_i: 40, generating a_i: 29
+generated b_i: 40, generating a_i: 43
+generated b_i: 40, generating a_i: 34
+generated b_i: 40, generating a_i: 23
+generated b_i: 40, generating a_i: 11
+generated b_i: 40, generating a_i: 39
+generated b_i: 40, generating a_i: 6
+generated b_i: 40, generating a_i: 32
+generated b_i: 40, generating a_i: 0
+generated b_i: 40, generating a_i: 37
+generated b_i: 40, generating a_i: 19
+generated b_i: 40, generating a_i: 26
+generated b_i: 40, generating a_i: 35
+generated b_i: 40, generating a_i: 48
+generated b_i: 40, generating a_i: 32
+generated b_i: 40, generating a_i: 0
+generated b_i: 40, generating a_i: 33
+generated b_i: 40, generating a_i: 40
+generated b_i: 40, generating a_i: 19
+generated b_i: 40, generating a_i: 2
+generated b_i: 40, generating a_i: 42
+generated b_i: 40, generating a_i: 46
+generated b_i: 40, generating a_i: 41
+generated b_i: 40, generating a_i: 13
+generated b_i: 40, generating a_i: 48
+generated b_i: 40, generating a_i: 24
+generated b_i: 40, generating a_i: 15
+generated b_i: 40, generating a_i: 39
+generated b_i: 40, generating a_i: 31
+generated b_i: 40, generating a_i: 9
+generated b_i: 40, generating a_i: 49
+generated b_i: 40, generating a_i: 22
+generated b_i: 40, generating a_i: 23
+generated b_i: 40, generating a_i: 0
+generated b_i: 40, generating a_i: 21
+generated b_i: 40, generating a_i: 29
+generated b_i: 40, generating a_i: 41
+generated b_i: 40, generating a_i: 16
+generated b_i: 40, generating a_i: 4
+generated b_i: 40, generating a_i: 17
+generated b_i: 40, generating a_i: 8
+generated b_i: 40, generating a_i: 44
+generated b_i: 40, generating a_i: 34
+generated b_i: 40, generating a_i: 14
+generated b_i: 40, generating a_i: 37
+generated b_i: 40, generating a_i: 28
+a_i: 28, b_i: 40
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.92%
+generating b_i: 32
+generating b_i: 41
+generating b_i: 10
+generating b_i: 24
+generating b_i: 43
+generating b_i: 31
+generated b_i: 31, generating a_i: 46
+generated b_i: 31, generating a_i: 21
+generated b_i: 31, generating a_i: 28
+generated b_i: 31, generating a_i: 43
+generated b_i: 31, generating a_i: 6
+generated b_i: 31, generating a_i: 19
+generated b_i: 31, generating a_i: 12
+generated b_i: 31, generating a_i: 6
+generated b_i: 31, generating a_i: 24
+generated b_i: 31, generating a_i: 48
+generated b_i: 31, generating a_i: 4
+generated b_i: 31, generating a_i: 0
+a_i: 0, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 97.96%
+generating b_i: 49
+generating b_i: 0
+generated b_i: 0, generating a_i: 44
+generated b_i: 0, generating a_i: 8
+generated b_i: 0, generating a_i: 22
+generated b_i: 0, generating a_i: 43
+generated b_i: 0, generating a_i: 36
+generated b_i: 0, generating a_i: 15
+generated b_i: 0, generating a_i: 8
+generated b_i: 0, generating a_i: 39
+generated b_i: 0, generating a_i: 31
+generated b_i: 0, generating a_i: 8
+generated b_i: 0, generating a_i: 7
+generated b_i: 0, generating a_i: 5
+generated b_i: 0, generating a_i: 3
+generated b_i: 0, generating a_i: 30
+generated b_i: 0, generating a_i: 31
+generated b_i: 0, generating a_i: 29
+generated b_i: 0, generating a_i: 47
+generated b_i: 0, generating a_i: 19
+generated b_i: 0, generating a_i: 33
+generated b_i: 0, generating a_i: 37
+generated b_i: 0, generating a_i: 34
+a_i: 34, b_i: 0
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.00%
+generating b_i: 18
+generating b_i: 2
+generating b_i: 1
+generating b_i: 24
+generating b_i: 1
+generating b_i: 12
+generating b_i: 44
+generating b_i: 29
+generating b_i: 19
+generated b_i: 19, generating a_i: 18
+generated b_i: 19, generating a_i: 11
+generated b_i: 19, generating a_i: 33
+generated b_i: 19, generating a_i: 44
+generated b_i: 19, generating a_i: 16
+generated b_i: 19, generating a_i: 15
+generated b_i: 19, generating a_i: 5
+generated b_i: 19, generating a_i: 24
+generated b_i: 19, generating a_i: 39
+generated b_i: 19, generating a_i: 12
+generated b_i: 19, generating a_i: 1
+generated b_i: 19, generating a_i: 13
+generated b_i: 19, generating a_i: 7
+generated b_i: 19, generating a_i: 29
+generated b_i: 19, generating a_i: 23
+a_i: 23, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.04%
+generating b_i: 48
+generating b_i: 27
+generating b_i: 49
+generating b_i: 0
+generating b_i: 6
+generated b_i: 6, generating a_i: 39
+generated b_i: 6, generating a_i: 19
+generated b_i: 6, generating a_i: 16
+generated b_i: 6, generating a_i: 41
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 40
+generated b_i: 6, generating a_i: 3
+generated b_i: 6, generating a_i: 45
+a_i: 45, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.08%
+generating b_i: 3
+generating b_i: 44
+generating b_i: 4
+generating b_i: 24
+generating b_i: 11
+generating b_i: 18
+generating b_i: 44
+generating b_i: 7
+generating b_i: 33
+generating b_i: 17
+generating b_i: 37
+generating b_i: 46
+generating b_i: 15
+generating b_i: 15
+generating b_i: 14
+generating b_i: 40
+generating b_i: 45
+generating b_i: 29
+generating b_i: 13
+generating b_i: 21
+generating b_i: 32
+generating b_i: 36
+generated b_i: 36, generating a_i: 48
+generated b_i: 36, generating a_i: 35
+generated b_i: 36, generating a_i: 22
+generated b_i: 36, generating a_i: 47
+a_i: 47, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.12%
+generating b_i: 8
+generated b_i: 8, generating a_i: 0
+generated b_i: 8, generating a_i: 9
+generated b_i: 8, generating a_i: 24
+generated b_i: 8, generating a_i: 37
+a_i: 37, b_i: 8
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.16%
+generating b_i: 23
+generating b_i: 4
+generating b_i: 39
+generating b_i: 34
+generated b_i: 34, generating a_i: 2
+generated b_i: 34, generating a_i: 43
+generated b_i: 34, generating a_i: 14
+generated b_i: 34, generating a_i: 0
+generated b_i: 34, generating a_i: 22
+generated b_i: 34, generating a_i: 5
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 2
+generated b_i: 34, generating a_i: 16
+generated b_i: 34, generating a_i: 20
+generated b_i: 34, generating a_i: 21
+generated b_i: 34, generating a_i: 27
+a_i: 27, b_i: 34
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.20%
+generating b_i: 22
+generating b_i: 39
+generating b_i: 0
+generating b_i: 17
+generating b_i: 41
+generating b_i: 4
+generating b_i: 5
+generating b_i: 45
+generating b_i: 26
+generating b_i: 12
+generating b_i: 0
+generating b_i: 30
+generating b_i: 44
+generating b_i: 28
+generating b_i: 28
+generating b_i: 3
+generating b_i: 35
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 2
+generated b_i: 35, generating a_i: 38
+a_i: 38, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.24%
+generating b_i: 15
+generating b_i: 47
+generating b_i: 41
+generating b_i: 16
+generating b_i: 49
+generating b_i: 19
+generated b_i: 19, generating a_i: 35
+generated b_i: 19, generating a_i: 47
+generated b_i: 19, generating a_i: 37
+a_i: 37, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.28%
+generating b_i: 11
+generating b_i: 16
+generating b_i: 32
+generating b_i: 21
+generating b_i: 23
+generating b_i: 27
+generating b_i: 8
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 12
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 21
+generated b_i: 8, generating a_i: 4
+generated b_i: 8, generating a_i: 19
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 48
+a_i: 48, b_i: 8
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.32%
+generating b_i: 36
+generated b_i: 36, generating a_i: 27
+generated b_i: 36, generating a_i: 26
+a_i: 26, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.36%
+generating b_i: 7
+generating b_i: 1
+generating b_i: 21
+generating b_i: 3
+generating b_i: 14
+generating b_i: 25
+generating b_i: 46
+generating b_i: 48
+generating b_i: 14
+generating b_i: 48
+generating b_i: 0
+generating b_i: 5
+generating b_i: 9
+generating b_i: 46
+generating b_i: 23
+generating b_i: 30
+generating b_i: 41
+generating b_i: 20
+generating b_i: 28
+generating b_i: 46
+generating b_i: 1
+generating b_i: 35
+generated b_i: 35, generating a_i: 8
+generated b_i: 35, generating a_i: 38
+generated b_i: 35, generating a_i: 45
+generated b_i: 35, generating a_i: 38
+generated b_i: 35, generating a_i: 11
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 17
+generated b_i: 35, generating a_i: 32
+generated b_i: 35, generating a_i: 1
+generated b_i: 35, generating a_i: 4
+a_i: 4, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.40%
+generating b_i: 3
+generating b_i: 41
+generating b_i: 23
+generating b_i: 45
+generating b_i: 6
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 49
+a_i: 49, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.44%
+generating b_i: 16
+generating b_i: 22
+generating b_i: 46
+generating b_i: 35
+generated b_i: 35, generating a_i: 20
+generated b_i: 35, generating a_i: 19
+generated b_i: 35, generating a_i: 45
+generated b_i: 35, generating a_i: 36
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 23
+a_i: 23, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.48%
+generating b_i: 24
+generating b_i: 43
+generating b_i: 9
+generating b_i: 21
+generating b_i: 14
+generating b_i: 23
+generating b_i: 22
+generating b_i: 9
+generating b_i: 25
+generating b_i: 16
+generating b_i: 2
+generating b_i: 36
+generated b_i: 36, generating a_i: 1
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 10
+generated b_i: 36, generating a_i: 38
+generated b_i: 36, generating a_i: 25
+generated b_i: 36, generating a_i: 18
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 31
+generated b_i: 36, generating a_i: 49
+generated b_i: 36, generating a_i: 27
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 9
+generated b_i: 36, generating a_i: 27
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 32
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 31
+generated b_i: 36, generating a_i: 43
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 43
+generated b_i: 36, generating a_i: 14
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 24
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 43
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 47
+generated b_i: 36, generating a_i: 14
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 3
+a_i: 3, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.52%
+generating b_i: 41
+generating b_i: 45
+generating b_i: 22
+generating b_i: 31
+generated b_i: 31, generating a_i: 0
+generated b_i: 31, generating a_i: 42
+a_i: 42, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.56%
+generating b_i: 13
+generating b_i: 38
+generating b_i: 42
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 42
+a_i: 42, b_i: 42
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.60%
+generating b_i: 28
+generating b_i: 19
+generated b_i: 19, generating a_i: 22
+a_i: 22, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.64%
+generating b_i: 42
+generated b_i: 42, generating a_i: 34
+generated b_i: 42, generating a_i: 41
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 29
+generated b_i: 42, generating a_i: 3
+generated b_i: 42, generating a_i: 17
+generated b_i: 42, generating a_i: 16
+generated b_i: 42, generating a_i: 27
+generated b_i: 42, generating a_i: 31
+generated b_i: 42, generating a_i: 0
+generated b_i: 42, generating a_i: 13
+generated b_i: 42, generating a_i: 42
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 39
+generated b_i: 42, generating a_i: 39
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 11
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 43
+generated b_i: 42, generating a_i: 43
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 18
+generated b_i: 42, generating a_i: 37
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 37
+generated b_i: 42, generating a_i: 35
+generated b_i: 42, generating a_i: 17
+generated b_i: 42, generating a_i: 46
+generated b_i: 42, generating a_i: 33
+generated b_i: 42, generating a_i: 18
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 32
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 4
+generated b_i: 42, generating a_i: 1
+generated b_i: 42, generating a_i: 1
+generated b_i: 42, generating a_i: 3
+generated b_i: 42, generating a_i: 45
+generated b_i: 42, generating a_i: 30
+generated b_i: 42, generating a_i: 30
+generated b_i: 42, generating a_i: 45
+generated b_i: 42, generating a_i: 47
+generated b_i: 42, generating a_i: 45
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 43
+generated b_i: 42, generating a_i: 41
+generated b_i: 42, generating a_i: 26
+generated b_i: 42, generating a_i: 9
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 2
+generated b_i: 42, generating a_i: 10
+generated b_i: 42, generating a_i: 32
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 31
+generated b_i: 42, generating a_i: 44
+generated b_i: 42, generating a_i: 1
+generated b_i: 42, generating a_i: 30
+generated b_i: 42, generating a_i: 25
+generated b_i: 42, generating a_i: 35
+generated b_i: 42, generating a_i: 14
+generated b_i: 42, generating a_i: 49
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 34
+generated b_i: 42, generating a_i: 31
+generated b_i: 42, generating a_i: 33
+generated b_i: 42, generating a_i: 7
+generated b_i: 42, generating a_i: 44
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 45
+generated b_i: 42, generating a_i: 31
+generated b_i: 42, generating a_i: 19
+generated b_i: 42, generating a_i: 8
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 13
+generated b_i: 42, generating a_i: 9
+generated b_i: 42, generating a_i: 1
+generated b_i: 42, generating a_i: 48
+generated b_i: 42, generating a_i: 0
+generated b_i: 42, generating a_i: 8
+generated b_i: 42, generating a_i: 27
+generated b_i: 42, generating a_i: 46
+generated b_i: 42, generating a_i: 24
+generated b_i: 42, generating a_i: 10
+generated b_i: 42, generating a_i: 7
+generated b_i: 42, generating a_i: 16
+generated b_i: 42, generating a_i: 12
+generated b_i: 42, generating a_i: 48
+generated b_i: 42, generating a_i: 28
+generated b_i: 42, generating a_i: 30
+generated b_i: 42, generating a_i: 21
+generated b_i: 42, generating a_i: 37
+generated b_i: 42, generating a_i: 5
+generated b_i: 42, generating a_i: 6
+generated b_i: 42, generating a_i: 19
+generated b_i: 42, generating a_i: 34
+generated b_i: 42, generating a_i: 43
+generated b_i: 42, generating a_i: 40
+a_i: 40, b_i: 42
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.68%
+generating b_i: 48
+generating b_i: 18
+generating b_i: 44
+generating b_i: 46
+generating b_i: 27
+generating b_i: 18
+generating b_i: 38
+generating b_i: 12
+generating b_i: 29
+generating b_i: 41
+generating b_i: 0
+generating b_i: 1
+generating b_i: 19
+generated b_i: 19, generating a_i: 33
+generated b_i: 19, generating a_i: 30
+a_i: 30, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.72%
+generating b_i: 45
+generating b_i: 11
+generating b_i: 9
+generating b_i: 22
+generating b_i: 10
+generating b_i: 32
+generating b_i: 45
+generating b_i: 38
+generating b_i: 18
+generating b_i: 34
+generated b_i: 34, generating a_i: 8
+generated b_i: 34, generating a_i: 39
+generated b_i: 34, generating a_i: 33
+generated b_i: 34, generating a_i: 1
+a_i: 1, b_i: 34
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.76%
+generating b_i: 29
+generating b_i: 7
+generating b_i: 37
+generating b_i: 4
+generating b_i: 45
+generating b_i: 15
+generating b_i: 22
+generating b_i: 0
+generating b_i: 32
+generating b_i: 36
+generated b_i: 36, generating a_i: 49
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 32
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 42
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 2
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 6
+a_i: 6, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.80%
+generating b_i: 9
+generating b_i: 26
+generating b_i: 29
+generating b_i: 0
+generating b_i: 16
+generating b_i: 5
+generating b_i: 0
+generating b_i: 33
+generating b_i: 43
+generating b_i: 13
+generating b_i: 2
+generating b_i: 35
+generated b_i: 35, generating a_i: 45
+generated b_i: 35, generating a_i: 21
+generated b_i: 35, generating a_i: 2
+generated b_i: 35, generating a_i: 13
+a_i: 13, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.84%
+generating b_i: 21
+generating b_i: 0
+generating b_i: 20
+generating b_i: 0
+generating b_i: 32
+generating b_i: 44
+generating b_i: 3
+generating b_i: 22
+generating b_i: 24
+generating b_i: 1
+generating b_i: 22
+generating b_i: 44
+generating b_i: 15
+generating b_i: 46
+generating b_i: 34
+generated b_i: 34, generating a_i: 16
+generated b_i: 34, generating a_i: 44
+generated b_i: 34, generating a_i: 24
+generated b_i: 34, generating a_i: 32
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 1
+generated b_i: 34, generating a_i: 44
+generated b_i: 34, generating a_i: 29
+generated b_i: 34, generating a_i: 17
+generated b_i: 34, generating a_i: 7
+generated b_i: 34, generating a_i: 37
+generated b_i: 34, generating a_i: 19
+generated b_i: 34, generating a_i: 1
+generated b_i: 34, generating a_i: 44
+generated b_i: 34, generating a_i: 30
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 28
+generated b_i: 34, generating a_i: 3
+generated b_i: 34, generating a_i: 36
+generated b_i: 34, generating a_i: 37
+generated b_i: 34, generating a_i: 14
+generated b_i: 34, generating a_i: 8
+generated b_i: 34, generating a_i: 5
+generated b_i: 34, generating a_i: 30
+generated b_i: 34, generating a_i: 37
+generated b_i: 34, generating a_i: 42
+generated b_i: 34, generating a_i: 28
+generated b_i: 34, generating a_i: 49
+generated b_i: 34, generating a_i: 39
+generated b_i: 34, generating a_i: 36
+generated b_i: 34, generating a_i: 22
+generated b_i: 34, generating a_i: 16
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 10
+generated b_i: 34, generating a_i: 13
+generated b_i: 34, generating a_i: 15
+generated b_i: 34, generating a_i: 27
+generated b_i: 34, generating a_i: 33
+generated b_i: 34, generating a_i: 3
+generated b_i: 34, generating a_i: 25
+generated b_i: 34, generating a_i: 5
+generated b_i: 34, generating a_i: 16
+generated b_i: 34, generating a_i: 46
+generated b_i: 34, generating a_i: 24
+generated b_i: 34, generating a_i: 21
+generated b_i: 34, generating a_i: 35
+generated b_i: 34, generating a_i: 17
+generated b_i: 34, generating a_i: 0
+generated b_i: 34, generating a_i: 16
+generated b_i: 34, generating a_i: 11
+generated b_i: 34, generating a_i: 11
+generated b_i: 34, generating a_i: 36
+generated b_i: 34, generating a_i: 25
+generated b_i: 34, generating a_i: 17
+generated b_i: 34, generating a_i: 38
+generated b_i: 34, generating a_i: 10
+generated b_i: 34, generating a_i: 42
+generated b_i: 34, generating a_i: 17
+generated b_i: 34, generating a_i: 15
+generated b_i: 34, generating a_i: 20
+generated b_i: 34, generating a_i: 4
+generated b_i: 34, generating a_i: 35
+generated b_i: 34, generating a_i: 35
+generated b_i: 34, generating a_i: 42
+generated b_i: 34, generating a_i: 33
+generated b_i: 34, generating a_i: 32
+generated b_i: 34, generating a_i: 3
+generated b_i: 34, generating a_i: 4
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 3
+generated b_i: 34, generating a_i: 8
+generated b_i: 34, generating a_i: 18
+generated b_i: 34, generating a_i: 41
+generated b_i: 34, generating a_i: 39
+generated b_i: 34, generating a_i: 44
+generated b_i: 34, generating a_i: 20
+generated b_i: 34, generating a_i: 32
+generated b_i: 34, generating a_i: 41
+generated b_i: 34, generating a_i: 19
+generated b_i: 34, generating a_i: 27
+generated b_i: 34, generating a_i: 23
+generated b_i: 34, generating a_i: 7
+generated b_i: 34, generating a_i: 13
+generated b_i: 34, generating a_i: 11
+generated b_i: 34, generating a_i: 28
+generated b_i: 34, generating a_i: 39
+generated b_i: 34, generating a_i: 23
+generated b_i: 34, generating a_i: 25
+generated b_i: 34, generating a_i: 13
+generated b_i: 34, generating a_i: 22
+generated b_i: 34, generating a_i: 31
+generated b_i: 34, generating a_i: 48
+generated b_i: 34, generating a_i: 3
+generated b_i: 34, generating a_i: 29
+generated b_i: 34, generating a_i: 43
+generated b_i: 34, generating a_i: 29
+generated b_i: 34, generating a_i: 37
+generated b_i: 34, generating a_i: 49
+generated b_i: 34, generating a_i: 5
+generated b_i: 34, generating a_i: 1
+generated b_i: 34, generating a_i: 11
+generated b_i: 34, generating a_i: 36
+generated b_i: 34, generating a_i: 13
+generated b_i: 34, generating a_i: 8
+generated b_i: 34, generating a_i: 39
+generated b_i: 34, generating a_i: 41
+generated b_i: 34, generating a_i: 9
+a_i: 9, b_i: 34
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.88%
+generating b_i: 44
+generating b_i: 42
+generated b_i: 42, generating a_i: 19
+generated b_i: 42, generating a_i: 32
+generated b_i: 42, generating a_i: 36
+a_i: 36, b_i: 42
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.92%
+generating b_i: 4
+generating b_i: 32
+generating b_i: 41
+generating b_i: 17
+generating b_i: 10
+generating b_i: 46
+generating b_i: 1
+generating b_i: 33
+generating b_i: 43
+generating b_i: 7
+generating b_i: 5
+generating b_i: 47
+generating b_i: 3
+generating b_i: 17
+generating b_i: 23
+generating b_i: 9
+generating b_i: 46
+generating b_i: 49
+generating b_i: 26
+generating b_i: 11
+generating b_i: 47
+generating b_i: 29
+generating b_i: 41
+generating b_i: 3
+generating b_i: 0
+generating b_i: 47
+generating b_i: 32
+generating b_i: 8
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 0
+generated b_i: 8, generating a_i: 35
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 34
+generated b_i: 8, generating a_i: 9
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 14
+generated b_i: 8, generating a_i: 23
+a_i: 23, b_i: 8
+Query saved in:
+Grid saved in:
+====================
+Progress : 98.96%
+generating b_i: 2
+generating b_i: 36
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 18
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 5
+generated b_i: 36, generating a_i: 10
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 35
+generated b_i: 36, generating a_i: 33
+generated b_i: 36, generating a_i: 25
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 47
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 30
+generated b_i: 36, generating a_i: 31
+generated b_i: 36, generating a_i: 49
+generated b_i: 36, generating a_i: 30
+generated b_i: 36, generating a_i: 9
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 28
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 20
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 11
+generated b_i: 36, generating a_i: 34
+a_i: 34, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.00%
+generating b_i: 7
+generating b_i: 0
+generating b_i: 13
+generating b_i: 12
+generating b_i: 4
+generating b_i: 22
+generating b_i: 7
+generating b_i: 8
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 10
+generated b_i: 8, generating a_i: 16
+a_i: 16, b_i: 8
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.04%
+generating b_i: 9
+generating b_i: 21
+generating b_i: 36
+generated b_i: 36, generating a_i: 13
+generated b_i: 36, generating a_i: 1
+generated b_i: 36, generating a_i: 18
+generated b_i: 36, generating a_i: 10
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 35
+generated b_i: 36, generating a_i: 1
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 34
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 24
+generated b_i: 36, generating a_i: 33
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 22
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 38
+generated b_i: 36, generating a_i: 36
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 6
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 6
+generated b_i: 36, generating a_i: 32
+generated b_i: 36, generating a_i: 27
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 22
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 5
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 24
+generated b_i: 36, generating a_i: 42
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 8
+a_i: 8, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.08%
+generating b_i: 21
+generating b_i: 7
+generating b_i: 1
+generating b_i: 5
+generating b_i: 49
+generating b_i: 27
+generating b_i: 2
+generating b_i: 33
+generating b_i: 28
+generating b_i: 12
+generating b_i: 1
+generating b_i: 47
+generating b_i: 17
+generating b_i: 28
+generating b_i: 1
+generating b_i: 28
+generating b_i: 22
+generating b_i: 20
+generating b_i: 34
+generating b_i: 14
+generating b_i: 9
+generating b_i: 0
+generating b_i: 40
+generating b_i: 7
+generating b_i: 22
+generating b_i: 47
+generating b_i: 33
+generating b_i: 49
+generating b_i: 5
+generating b_i: 0
+generating b_i: 0
+generating b_i: 42
+generating b_i: 40
+generating b_i: 38
+generating b_i: 49
+generating b_i: 14
+generating b_i: 12
+generating b_i: 48
+generating b_i: 13
+generating b_i: 9
+generating b_i: 47
+generating b_i: 8
+generated b_i: 8, generating a_i: 37
+generated b_i: 8, generating a_i: 42
+generated b_i: 8, generating a_i: 37
+generated b_i: 8, generating a_i: 42
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 44
+generated b_i: 8, generating a_i: 42
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 30
+generated b_i: 8, generating a_i: 28
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 0
+generated b_i: 8, generating a_i: 15
+generated b_i: 8, generating a_i: 32
+generated b_i: 8, generating a_i: 27
+generated b_i: 8, generating a_i: 18
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 4
+generated b_i: 8, generating a_i: 26
+generated b_i: 8, generating a_i: 40
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 12
+generated b_i: 8, generating a_i: 5
+generated b_i: 8, generating a_i: 18
+generated b_i: 8, generating a_i: 18
+generated b_i: 8, generating a_i: 23
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 16
+generated b_i: 8, generating a_i: 14
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 11
+generated b_i: 8, generating a_i: 2
+generated b_i: 8, generating a_i: 5
+generated b_i: 8, generating a_i: 9
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 21
+generated b_i: 8, generating a_i: 32
+generated b_i: 8, generating a_i: 48
+generated b_i: 8, generating a_i: 14
+generated b_i: 8, generating a_i: 12
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 34
+generated b_i: 8, generating a_i: 35
+generated b_i: 8, generating a_i: 45
+generated b_i: 8, generating a_i: 48
+generated b_i: 8, generating a_i: 7
+generated b_i: 8, generating a_i: 11
+generated b_i: 8, generating a_i: 4
+generated b_i: 8, generating a_i: 7
+generated b_i: 8, generating a_i: 45
+generated b_i: 8, generating a_i: 34
+generated b_i: 8, generating a_i: 31
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 31
+generated b_i: 8, generating a_i: 39
+generated b_i: 8, generating a_i: 21
+generated b_i: 8, generating a_i: 5
+generated b_i: 8, generating a_i: 35
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 23
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 2
+generated b_i: 8, generating a_i: 35
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 41
+generated b_i: 8, generating a_i: 39
+generated b_i: 8, generating a_i: 15
+generated b_i: 8, generating a_i: 19
+generated b_i: 8, generating a_i: 2
+generated b_i: 8, generating a_i: 18
+generated b_i: 8, generating a_i: 48
+generated b_i: 8, generating a_i: 25
+generated b_i: 8, generating a_i: 25
+generated b_i: 8, generating a_i: 5
+generated b_i: 8, generating a_i: 36
+generated b_i: 8, generating a_i: 16
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 10
+generated b_i: 8, generating a_i: 23
+generated b_i: 8, generating a_i: 17
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 48
+generated b_i: 8, generating a_i: 44
+generated b_i: 8, generating a_i: 23
+generated b_i: 8, generating a_i: 34
+generated b_i: 8, generating a_i: 42
+generated b_i: 8, generating a_i: 48
+generated b_i: 8, generating a_i: 40
+generated b_i: 8, generating a_i: 1
+generated b_i: 8, generating a_i: 12
+generated b_i: 8, generating a_i: 15
+generated b_i: 8, generating a_i: 19
+generated b_i: 8, generating a_i: 27
+generated b_i: 8, generating a_i: 2
+generated b_i: 8, generating a_i: 46
+generated b_i: 8, generating a_i: 33
+generated b_i: 8, generating a_i: 3
+generated b_i: 8, generating a_i: 17
+generated b_i: 8, generating a_i: 18
+generated b_i: 8, generating a_i: 46
+generated b_i: 8, generating a_i: 33
+generated b_i: 8, generating a_i: 24
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 7
+generated b_i: 8, generating a_i: 30
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 13
+generated b_i: 8, generating a_i: 38
+generated b_i: 8, generating a_i: 7
+generated b_i: 8, generating a_i: 4
+generated b_i: 8, generating a_i: 4
+generated b_i: 8, generating a_i: 8
+generated b_i: 8, generating a_i: 6
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 45
+generated b_i: 8, generating a_i: 19
+generated b_i: 8, generating a_i: 0
+generated b_i: 8, generating a_i: 35
+generated b_i: 8, generating a_i: 25
+generated b_i: 8, generating a_i: 20
+generated b_i: 8, generating a_i: 41
+generated b_i: 8, generating a_i: 17
+generated b_i: 8, generating a_i: 5
+generated b_i: 8, generating a_i: 49
+generated b_i: 8, generating a_i: 22
+generated b_i: 8, generating a_i: 23
+generated b_i: 8, generating a_i: 47
+generated b_i: 8, generating a_i: 37
+generated b_i: 8, generating a_i: 37
+generated b_i: 8, generating a_i: 31
+generated b_i: 8, generating a_i: 28
+generated b_i: 8, generating a_i: 40
+generated b_i: 8, generating a_i: 41
+generated b_i: 8, generating a_i: 40
+generated b_i: 8, generating a_i: 29
+a_i: 29, b_i: 8
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.12%
+generating b_i: 15
+generating b_i: 43
+generating b_i: 29
+generating b_i: 24
+generating b_i: 39
+generating b_i: 21
+generating b_i: 41
+generating b_i: 10
+generating b_i: 25
+generating b_i: 24
+generating b_i: 31
+generated b_i: 31, generating a_i: 8
+a_i: 8, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.16%
+generating b_i: 41
+generating b_i: 2
+generating b_i: 48
+generating b_i: 39
+generating b_i: 3
+generating b_i: 18
+generating b_i: 15
+generating b_i: 28
+generating b_i: 13
+generating b_i: 7
+generating b_i: 1
+generating b_i: 40
+generating b_i: 8
+generating b_i: 5
+generating b_i: 49
+generating b_i: 21
+generating b_i: 7
+generating b_i: 20
+generating b_i: 20
+generating b_i: 22
+generating b_i: 16
+generating b_i: 29
+generating b_i: 39
+generating b_i: 10
+generating b_i: 41
+generating b_i: 31
+generated b_i: 31, generating a_i: 6
+generated b_i: 31, generating a_i: 1
+generated b_i: 31, generating a_i: 3
+generated b_i: 31, generating a_i: 45
+generated b_i: 31, generating a_i: 31
+generated b_i: 31, generating a_i: 15
+generated b_i: 31, generating a_i: 0
+generated b_i: 31, generating a_i: 17
+generated b_i: 31, generating a_i: 7
+a_i: 7, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.20%
+generating b_i: 16
+generating b_i: 11
+generating b_i: 39
+generating b_i: 38
+generating b_i: 29
+generating b_i: 20
+generating b_i: 24
+generating b_i: 41
+generating b_i: 8
+generating b_i: 32
+generating b_i: 3
+generating b_i: 21
+generating b_i: 10
+generating b_i: 29
+generating b_i: 2
+generating b_i: 22
+generating b_i: 13
+generating b_i: 11
+generating b_i: 1
+generating b_i: 43
+generating b_i: 30
+generating b_i: 5
+generating b_i: 27
+generating b_i: 27
+generating b_i: 2
+generating b_i: 44
+generating b_i: 24
+generating b_i: 19
+generated b_i: 19, generating a_i: 44
+generated b_i: 19, generating a_i: 35
+generated b_i: 19, generating a_i: 46
+generated b_i: 19, generating a_i: 42
+generated b_i: 19, generating a_i: 34
+generated b_i: 19, generating a_i: 25
+generated b_i: 19, generating a_i: 32
+generated b_i: 19, generating a_i: 18
+generated b_i: 19, generating a_i: 10
+generated b_i: 19, generating a_i: 47
+generated b_i: 19, generating a_i: 39
+generated b_i: 19, generating a_i: 44
+generated b_i: 19, generating a_i: 18
+generated b_i: 19, generating a_i: 42
+generated b_i: 19, generating a_i: 31
+generated b_i: 19, generating a_i: 29
+generated b_i: 19, generating a_i: 15
+generated b_i: 19, generating a_i: 20
+a_i: 20, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.24%
+generating b_i: 28
+generating b_i: 14
+generating b_i: 29
+generating b_i: 38
+generating b_i: 49
+generating b_i: 10
+generating b_i: 14
+generating b_i: 19
+generated b_i: 19, generating a_i: 25
+generated b_i: 19, generating a_i: 14
+generated b_i: 19, generating a_i: 47
+generated b_i: 19, generating a_i: 8
+generated b_i: 19, generating a_i: 8
+generated b_i: 19, generating a_i: 41
+generated b_i: 19, generating a_i: 41
+generated b_i: 19, generating a_i: 27
+generated b_i: 19, generating a_i: 31
+generated b_i: 19, generating a_i: 27
+generated b_i: 19, generating a_i: 19
+generated b_i: 19, generating a_i: 3
+generated b_i: 19, generating a_i: 30
+generated b_i: 19, generating a_i: 18
+generated b_i: 19, generating a_i: 28
+a_i: 28, b_i: 19
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.28%
+generating b_i: 32
+generating b_i: 33
+generating b_i: 28
+generating b_i: 39
+generating b_i: 38
+generating b_i: 33
+generating b_i: 26
+generating b_i: 2
+generating b_i: 9
+generating b_i: 48
+generating b_i: 32
+generating b_i: 48
+generating b_i: 41
+generating b_i: 46
+generating b_i: 46
+generating b_i: 39
+generating b_i: 27
+generating b_i: 21
+generating b_i: 28
+generating b_i: 28
+generating b_i: 32
+generating b_i: 49
+generating b_i: 44
+generating b_i: 8
+generating b_i: 29
+generating b_i: 18
+generating b_i: 24
+generating b_i: 7
+generating b_i: 37
+generating b_i: 0
+generating b_i: 13
+generating b_i: 43
+generating b_i: 11
+generating b_i: 25
+generating b_i: 6
+generated b_i: 6, generating a_i: 47
+generated b_i: 6, generating a_i: 43
+a_i: 43, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.32%
+generating b_i: 25
+generating b_i: 28
+generating b_i: 24
+generating b_i: 47
+generating b_i: 6
+generated b_i: 6, generating a_i: 47
+generated b_i: 6, generating a_i: 1
+generated b_i: 6, generating a_i: 15
+generated b_i: 6, generating a_i: 39
+generated b_i: 6, generating a_i: 14
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 38
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 8
+generated b_i: 6, generating a_i: 39
+generated b_i: 6, generating a_i: 42
+a_i: 42, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.36%
+generating b_i: 4
+generating b_i: 46
+generating b_i: 20
+generating b_i: 27
+generating b_i: 47
+generating b_i: 1
+generating b_i: 0
+generating b_i: 17
+generating b_i: 48
+generating b_i: 35
+generated b_i: 35, generating a_i: 24
+a_i: 24, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.40%
+generating b_i: 27
+generating b_i: 2
+generating b_i: 22
+generating b_i: 36
+generated b_i: 36, generating a_i: 25
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 7
+generated b_i: 36, generating a_i: 9
+generated b_i: 36, generating a_i: 11
+generated b_i: 36, generating a_i: 17
+generated b_i: 36, generating a_i: 17
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 17
+generated b_i: 36, generating a_i: 31
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 8
+generated b_i: 36, generating a_i: 17
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 20
+generated b_i: 36, generating a_i: 43
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 18
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 6
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 20
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 32
+generated b_i: 36, generating a_i: 19
+generated b_i: 36, generating a_i: 30
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 30
+generated b_i: 36, generating a_i: 9
+generated b_i: 36, generating a_i: 36
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 26
+generated b_i: 36, generating a_i: 33
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 1
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 27
+generated b_i: 36, generating a_i: 28
+generated b_i: 36, generating a_i: 25
+generated b_i: 36, generating a_i: 45
+generated b_i: 36, generating a_i: 6
+generated b_i: 36, generating a_i: 16
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 31
+generated b_i: 36, generating a_i: 37
+generated b_i: 36, generating a_i: 41
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 7
+generated b_i: 36, generating a_i: 6
+generated b_i: 36, generating a_i: 5
+generated b_i: 36, generating a_i: 40
+generated b_i: 36, generating a_i: 33
+generated b_i: 36, generating a_i: 23
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 49
+generated b_i: 36, generating a_i: 15
+generated b_i: 36, generating a_i: 13
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 3
+generated b_i: 36, generating a_i: 21
+generated b_i: 36, generating a_i: 42
+generated b_i: 36, generating a_i: 22
+generated b_i: 36, generating a_i: 39
+generated b_i: 36, generating a_i: 44
+generated b_i: 36, generating a_i: 0
+generated b_i: 36, generating a_i: 28
+generated b_i: 36, generating a_i: 35
+generated b_i: 36, generating a_i: 11
+generated b_i: 36, generating a_i: 33
+generated b_i: 36, generating a_i: 12
+generated b_i: 36, generating a_i: 14
+generated b_i: 36, generating a_i: 4
+generated b_i: 36, generating a_i: 47
+generated b_i: 36, generating a_i: 0
+generated b_i: 36, generating a_i: 46
+a_i: 46, b_i: 36
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.44%
+generating b_i: 26
+generating b_i: 25
+generating b_i: 47
+generating b_i: 23
+generating b_i: 15
+generating b_i: 14
+generating b_i: 2
+generating b_i: 1
+generating b_i: 29
+generating b_i: 16
+generating b_i: 45
+generating b_i: 31
+generated b_i: 31, generating a_i: 18
+generated b_i: 31, generating a_i: 48
+generated b_i: 31, generating a_i: 25
+a_i: 25, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.48%
+generating b_i: 1
+generating b_i: 3
+generating b_i: 26
+generating b_i: 15
+generating b_i: 7
+generating b_i: 42
+generating b_i: 21
+generating b_i: 26
+generating b_i: 29
+generating b_i: 25
+generating b_i: 41
+generating b_i: 18
+generating b_i: 21
+generating b_i: 27
+generating b_i: 27
+generating b_i: 48
+generating b_i: 31
+generated b_i: 31, generating a_i: 44
+generated b_i: 31, generating a_i: 8
+generated b_i: 31, generating a_i: 8
+generated b_i: 31, generating a_i: 33
+generated b_i: 31, generating a_i: 16
+a_i: 16, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.52%
+generating b_i: 24
+generating b_i: 4
+generating b_i: 33
+generating b_i: 49
+generating b_i: 7
+generating b_i: 29
+generating b_i: 40
+generating b_i: 31
+generated b_i: 31, generating a_i: 23
+a_i: 23, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.56%
+generating b_i: 26
+generating b_i: 30
+generating b_i: 37
+generating b_i: 26
+generating b_i: 40
+generating b_i: 49
+generating b_i: 17
+generating b_i: 20
+generating b_i: 16
+generating b_i: 28
+generating b_i: 35
+generated b_i: 35, generating a_i: 45
+generated b_i: 35, generating a_i: 9
+a_i: 9, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.60%
+generating b_i: 32
+generating b_i: 41
+generating b_i: 36
+generating b_i: 13
+generating b_i: 31
+generated b_i: 31, generating a_i: 42
+generated b_i: 31, generating a_i: 2
+generated b_i: 31, generating a_i: 38
+generated b_i: 31, generating a_i: 7
+generated b_i: 31, generating a_i: 48
+generated b_i: 31, generating a_i: 29
+generated b_i: 31, generating a_i: 32
+generated b_i: 31, generating a_i: 35
+generated b_i: 31, generating a_i: 13
+generated b_i: 31, generating a_i: 22
+generated b_i: 31, generating a_i: 13
+generated b_i: 31, generating a_i: 15
+generated b_i: 31, generating a_i: 49
+generated b_i: 31, generating a_i: 12
+generated b_i: 31, generating a_i: 16
+generated b_i: 31, generating a_i: 37
+generated b_i: 31, generating a_i: 4
+generated b_i: 31, generating a_i: 41
+generated b_i: 31, generating a_i: 13
+generated b_i: 31, generating a_i: 0
+generated b_i: 31, generating a_i: 30
+a_i: 30, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.64%
+generating b_i: 30
+generating b_i: 29
+generating b_i: 39
+generating b_i: 27
+generating b_i: 46
+generating b_i: 25
+generating b_i: 30
+generating b_i: 34
+generating b_i: 10
+generating b_i: 0
+generating b_i: 5
+generating b_i: 8
+generating b_i: 21
+generating b_i: 8
+generating b_i: 21
+generating b_i: 21
+generating b_i: 28
+generating b_i: 31
+generated b_i: 31, generating a_i: 11
+generated b_i: 31, generating a_i: 1
+generated b_i: 31, generating a_i: 16
+generated b_i: 31, generating a_i: 31
+generated b_i: 31, generating a_i: 21
+generated b_i: 31, generating a_i: 33
+generated b_i: 31, generating a_i: 11
+generated b_i: 31, generating a_i: 29
+generated b_i: 31, generating a_i: 16
+generated b_i: 31, generating a_i: 40
+generated b_i: 31, generating a_i: 37
+generated b_i: 31, generating a_i: 25
+generated b_i: 31, generating a_i: 17
+generated b_i: 31, generating a_i: 7
+generated b_i: 31, generating a_i: 18
+generated b_i: 31, generating a_i: 13
+generated b_i: 31, generating a_i: 49
+generated b_i: 31, generating a_i: 47
+generated b_i: 31, generating a_i: 1
+generated b_i: 31, generating a_i: 1
+generated b_i: 31, generating a_i: 8
+generated b_i: 31, generating a_i: 22
+generated b_i: 31, generating a_i: 4
+generated b_i: 31, generating a_i: 10
+generated b_i: 31, generating a_i: 18
+generated b_i: 31, generating a_i: 3
+generated b_i: 31, generating a_i: 0
+generated b_i: 31, generating a_i: 6
+generated b_i: 31, generating a_i: 34
+a_i: 34, b_i: 31
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.68%
+generating b_i: 29
+generating b_i: 19
+generating b_i: 37
+generating b_i: 37
+generating b_i: 31
+generating b_i: 42
+generating b_i: 42
+generating b_i: 36
+generating b_i: 29
+generating b_i: 46
+generating b_i: 3
+generating b_i: 8
+generating b_i: 37
+generating b_i: 12
+generating b_i: 46
+generating b_i: 14
+generating b_i: 39
+generating b_i: 4
+generating b_i: 27
+generating b_i: 19
+generating b_i: 31
+generating b_i: 43
+generating b_i: 24
+generating b_i: 15
+generating b_i: 49
+generating b_i: 42
+generating b_i: 42
+generating b_i: 28
+generating b_i: 6
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 45
+generated b_i: 6, generating a_i: 45
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 42
+generated b_i: 6, generating a_i: 34
+generated b_i: 6, generating a_i: 6
+a_i: 6, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.72%
+generating b_i: 26
+generating b_i: 23
+generating b_i: 27
+generating b_i: 8
+generating b_i: 26
+generating b_i: 22
+generating b_i: 13
+generating b_i: 18
+generating b_i: 22
+generating b_i: 32
+generating b_i: 45
+generating b_i: 38
+generating b_i: 13
+generating b_i: 41
+generating b_i: 10
+generating b_i: 3
+generating b_i: 16
+generating b_i: 5
+generating b_i: 39
+generating b_i: 27
+generating b_i: 19
+generating b_i: 42
+generating b_i: 35
+generated b_i: 35, generating a_i: 13
+generated b_i: 35, generating a_i: 31
+generated b_i: 35, generating a_i: 32
+generated b_i: 35, generating a_i: 27
+generated b_i: 35, generating a_i: 28
+generated b_i: 35, generating a_i: 22
+a_i: 22, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.76%
+generating b_i: 32
+generating b_i: 38
+generating b_i: 21
+generating b_i: 16
+generating b_i: 8
+generating b_i: 43
+generating b_i: 7
+generating b_i: 30
+generating b_i: 38
+generating b_i: 39
+generating b_i: 13
+generating b_i: 34
+generating b_i: 33
+generating b_i: 0
+generating b_i: 40
+generating b_i: 28
+generating b_i: 12
+generating b_i: 28
+generating b_i: 15
+generating b_i: 17
+generating b_i: 43
+generating b_i: 12
+generating b_i: 5
+generating b_i: 44
+generating b_i: 25
+generating b_i: 27
+generating b_i: 47
+generating b_i: 48
+generating b_i: 26
+generating b_i: 26
+generating b_i: 17
+generating b_i: 20
+generating b_i: 32
+generating b_i: 19
+generating b_i: 47
+generating b_i: 17
+generating b_i: 42
+generating b_i: 36
+generating b_i: 8
+generating b_i: 31
+generating b_i: 46
+generating b_i: 8
+generating b_i: 34
+generating b_i: 28
+generating b_i: 6
+generated b_i: 6, generating a_i: 10
+generated b_i: 6, generating a_i: 18
+generated b_i: 6, generating a_i: 14
+generated b_i: 6, generating a_i: 11
+generated b_i: 6, generating a_i: 40
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 47
+generated b_i: 6, generating a_i: 48
+generated b_i: 6, generating a_i: 41
+generated b_i: 6, generating a_i: 30
+generated b_i: 6, generating a_i: 36
+generated b_i: 6, generating a_i: 8
+generated b_i: 6, generating a_i: 19
+generated b_i: 6, generating a_i: 22
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 23
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 42
+generated b_i: 6, generating a_i: 7
+generated b_i: 6, generating a_i: 31
+generated b_i: 6, generating a_i: 30
+generated b_i: 6, generating a_i: 48
+generated b_i: 6, generating a_i: 11
+generated b_i: 6, generating a_i: 40
+generated b_i: 6, generating a_i: 43
+generated b_i: 6, generating a_i: 23
+generated b_i: 6, generating a_i: 22
+generated b_i: 6, generating a_i: 21
+generated b_i: 6, generating a_i: 5
+generated b_i: 6, generating a_i: 34
+generated b_i: 6, generating a_i: 1
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 18
+generated b_i: 6, generating a_i: 21
+generated b_i: 6, generating a_i: 35
+generated b_i: 6, generating a_i: 42
+generated b_i: 6, generating a_i: 18
+generated b_i: 6, generating a_i: 5
+generated b_i: 6, generating a_i: 9
+generated b_i: 6, generating a_i: 40
+generated b_i: 6, generating a_i: 28
+generated b_i: 6, generating a_i: 10
+generated b_i: 6, generating a_i: 45
+generated b_i: 6, generating a_i: 3
+generated b_i: 6, generating a_i: 41
+generated b_i: 6, generating a_i: 41
+generated b_i: 6, generating a_i: 23
+generated b_i: 6, generating a_i: 3
+generated b_i: 6, generating a_i: 35
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 7
+generated b_i: 6, generating a_i: 34
+generated b_i: 6, generating a_i: 32
+generated b_i: 6, generating a_i: 49
+generated b_i: 6, generating a_i: 13
+generated b_i: 6, generating a_i: 30
+generated b_i: 6, generating a_i: 48
+generated b_i: 6, generating a_i: 25
+a_i: 25, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.80%
+generating b_i: 36
+generating b_i: 38
+generating b_i: 19
+generating b_i: 31
+generating b_i: 0
+generating b_i: 32
+generating b_i: 35
+generated b_i: 35, generating a_i: 44
+generated b_i: 35, generating a_i: 26
+generated b_i: 35, generating a_i: 18
+generated b_i: 35, generating a_i: 9
+generated b_i: 35, generating a_i: 10
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 47
+generated b_i: 35, generating a_i: 18
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 2
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 14
+generated b_i: 35, generating a_i: 8
+generated b_i: 35, generating a_i: 8
+generated b_i: 35, generating a_i: 8
+generated b_i: 35, generating a_i: 48
+generated b_i: 35, generating a_i: 42
+generated b_i: 35, generating a_i: 1
+generated b_i: 35, generating a_i: 15
+generated b_i: 35, generating a_i: 16
+generated b_i: 35, generating a_i: 0
+a_i: 0, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.84%
+generating b_i: 9
+generating b_i: 29
+generating b_i: 21
+generating b_i: 28
+generating b_i: 24
+generating b_i: 31
+generating b_i: 28
+generating b_i: 21
+generating b_i: 22
+generating b_i: 47
+generating b_i: 22
+generating b_i: 8
+generating b_i: 36
+generating b_i: 20
+generating b_i: 2
+generating b_i: 27
+generating b_i: 17
+generating b_i: 44
+generating b_i: 48
+generating b_i: 39
+generating b_i: 39
+generating b_i: 44
+generating b_i: 13
+generating b_i: 47
+generating b_i: 21
+generating b_i: 30
+generating b_i: 7
+generating b_i: 29
+generating b_i: 34
+generating b_i: 26
+generating b_i: 9
+generating b_i: 43
+generating b_i: 47
+generating b_i: 25
+generating b_i: 15
+generating b_i: 39
+generating b_i: 44
+generating b_i: 30
+generating b_i: 21
+generating b_i: 7
+generating b_i: 0
+generating b_i: 27
+generating b_i: 2
+generating b_i: 29
+generating b_i: 35
+generated b_i: 35, generating a_i: 40
+generated b_i: 35, generating a_i: 1
+generated b_i: 35, generating a_i: 3
+a_i: 3, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.88%
+generating b_i: 37
+generating b_i: 18
+generating b_i: 38
+generating b_i: 14
+generating b_i: 37
+generating b_i: 20
+generating b_i: 24
+generating b_i: 16
+generating b_i: 7
+generating b_i: 12
+generating b_i: 30
+generating b_i: 44
+generating b_i: 1
+generating b_i: 40
+generating b_i: 34
+generating b_i: 9
+generating b_i: 32
+generating b_i: 21
+generating b_i: 24
+generating b_i: 34
+generating b_i: 7
+generating b_i: 10
+generating b_i: 41
+generating b_i: 39
+generating b_i: 11
+generating b_i: 46
+generating b_i: 2
+generating b_i: 4
+generating b_i: 26
+generating b_i: 21
+generating b_i: 27
+generating b_i: 37
+generating b_i: 19
+generating b_i: 10
+generating b_i: 13
+generating b_i: 47
+generating b_i: 39
+generating b_i: 2
+generating b_i: 40
+generating b_i: 9
+generating b_i: 6
+generated b_i: 6, generating a_i: 7
+generated b_i: 6, generating a_i: 44
+generated b_i: 6, generating a_i: 42
+generated b_i: 6, generating a_i: 29
+generated b_i: 6, generating a_i: 42
+generated b_i: 6, generating a_i: 34
+generated b_i: 6, generating a_i: 10
+generated b_i: 6, generating a_i: 39
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 34
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 27
+generated b_i: 6, generating a_i: 5
+generated b_i: 6, generating a_i: 6
+generated b_i: 6, generating a_i: 24
+generated b_i: 6, generating a_i: 25
+generated b_i: 6, generating a_i: 11
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 23
+generated b_i: 6, generating a_i: 2
+generated b_i: 6, generating a_i: 18
+generated b_i: 6, generating a_i: 29
+generated b_i: 6, generating a_i: 27
+generated b_i: 6, generating a_i: 44
+generated b_i: 6, generating a_i: 44
+generated b_i: 6, generating a_i: 32
+generated b_i: 6, generating a_i: 16
+generated b_i: 6, generating a_i: 6
+generated b_i: 6, generating a_i: 33
+generated b_i: 6, generating a_i: 12
+generated b_i: 6, generating a_i: 44
+generated b_i: 6, generating a_i: 16
+generated b_i: 6, generating a_i: 43
+generated b_i: 6, generating a_i: 28
+generated b_i: 6, generating a_i: 23
+generated b_i: 6, generating a_i: 18
+generated b_i: 6, generating a_i: 8
+generated b_i: 6, generating a_i: 45
+generated b_i: 6, generating a_i: 5
+generated b_i: 6, generating a_i: 16
+generated b_i: 6, generating a_i: 26
+a_i: 26, b_i: 6
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.92%
+generating b_i: 43
+generating b_i: 45
+generating b_i: 36
+generating b_i: 9
+generating b_i: 33
+generating b_i: 44
+generating b_i: 31
+generating b_i: 24
+generating b_i: 26
+generating b_i: 9
+generating b_i: 27
+generating b_i: 47
+generating b_i: 18
+generating b_i: 33
+generating b_i: 30
+generating b_i: 10
+generating b_i: 40
+generating b_i: 24
+generating b_i: 2
+generating b_i: 44
+generating b_i: 46
+generating b_i: 18
+generating b_i: 25
+generating b_i: 14
+generating b_i: 35
+generated b_i: 35, generating a_i: 24
+generated b_i: 35, generating a_i: 11
+generated b_i: 35, generating a_i: 48
+generated b_i: 35, generating a_i: 33
+generated b_i: 35, generating a_i: 43
+generated b_i: 35, generating a_i: 19
+generated b_i: 35, generating a_i: 27
+generated b_i: 35, generating a_i: 15
+generated b_i: 35, generating a_i: 20
+generated b_i: 35, generating a_i: 1
+generated b_i: 35, generating a_i: 48
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 23
+generated b_i: 35, generating a_i: 23
+generated b_i: 35, generating a_i: 3
+generated b_i: 35, generating a_i: 28
+generated b_i: 35, generating a_i: 5
+generated b_i: 35, generating a_i: 31
+generated b_i: 35, generating a_i: 7
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 44
+generated b_i: 35, generating a_i: 3
+generated b_i: 35, generating a_i: 40
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 24
+generated b_i: 35, generating a_i: 31
+generated b_i: 35, generating a_i: 41
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 3
+generated b_i: 35, generating a_i: 29
+generated b_i: 35, generating a_i: 39
+generated b_i: 35, generating a_i: 13
+generated b_i: 35, generating a_i: 42
+generated b_i: 35, generating a_i: 18
+generated b_i: 35, generating a_i: 19
+generated b_i: 35, generating a_i: 7
+generated b_i: 35, generating a_i: 19
+generated b_i: 35, generating a_i: 34
+generated b_i: 35, generating a_i: 20
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 15
+generated b_i: 35, generating a_i: 12
+generated b_i: 35, generating a_i: 4
+generated b_i: 35, generating a_i: 7
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 33
+generated b_i: 35, generating a_i: 21
+generated b_i: 35, generating a_i: 43
+generated b_i: 35, generating a_i: 17
+generated b_i: 35, generating a_i: 42
+generated b_i: 35, generating a_i: 48
+generated b_i: 35, generating a_i: 18
+generated b_i: 35, generating a_i: 1
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 42
+generated b_i: 35, generating a_i: 43
+generated b_i: 35, generating a_i: 35
+generated b_i: 35, generating a_i: 21
+generated b_i: 35, generating a_i: 34
+generated b_i: 35, generating a_i: 35
+generated b_i: 35, generating a_i: 26
+generated b_i: 35, generating a_i: 4
+generated b_i: 35, generating a_i: 29
+generated b_i: 35, generating a_i: 36
+generated b_i: 35, generating a_i: 10
+generated b_i: 35, generating a_i: 30
+generated b_i: 35, generating a_i: 47
+generated b_i: 35, generating a_i: 7
+generated b_i: 35, generating a_i: 23
+generated b_i: 35, generating a_i: 8
+generated b_i: 35, generating a_i: 0
+generated b_i: 35, generating a_i: 34
+generated b_i: 35, generating a_i: 45
+generated b_i: 35, generating a_i: 27
+generated b_i: 35, generating a_i: 47
+generated b_i: 35, generating a_i: 34
+generated b_i: 35, generating a_i: 28
+generated b_i: 35, generating a_i: 23
+generated b_i: 35, generating a_i: 31
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 49
+generated b_i: 35, generating a_i: 42
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 5
+generated b_i: 35, generating a_i: 16
+generated b_i: 35, generating a_i: 9
+generated b_i: 35, generating a_i: 15
+generated b_i: 35, generating a_i: 22
+generated b_i: 35, generating a_i: 27
+generated b_i: 35, generating a_i: 37
+generated b_i: 35, generating a_i: 6
+generated b_i: 35, generating a_i: 17
+generated b_i: 35, generating a_i: 29
+generated b_i: 35, generating a_i: 18
+generated b_i: 35, generating a_i: 46
+a_i: 46, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+Progress : 99.96%
+generating b_i: 34
+generating b_i: 24
+generating b_i: 18
+generating b_i: 32
+generating b_i: 34
+generating b_i: 32
+generating b_i: 34
+generating b_i: 0
+generating b_i: 20
+generating b_i: 33
+generating b_i: 26
+generating b_i: 34
+generating b_i: 12
+generating b_i: 21
+generating b_i: 41
+generating b_i: 4
+generating b_i: 5
+generating b_i: 23
+generating b_i: 29
+generating b_i: 1
+generating b_i: 34
+generating b_i: 46
+generating b_i: 41
+generating b_i: 5
+generating b_i: 31
+generating b_i: 34
+generating b_i: 49
+generating b_i: 0
+generating b_i: 33
+generating b_i: 36
+generating b_i: 21
+generating b_i: 38
+generating b_i: 48
+generating b_i: 28
+generating b_i: 43
+generating b_i: 34
+generating b_i: 2
+generating b_i: 13
+generating b_i: 45
+generating b_i: 32
+generating b_i: 4
+generating b_i: 25
+generating b_i: 41
+generating b_i: 32
+generating b_i: 38
+generating b_i: 10
+generating b_i: 43
+generating b_i: 7
+generating b_i: 29
+generating b_i: 16
+generating b_i: 18
+generating b_i: 12
+generating b_i: 43
+generating b_i: 19
+generating b_i: 21
+generating b_i: 11
+generating b_i: 7
+generating b_i: 18
+generating b_i: 31
+generating b_i: 17
+generating b_i: 6
+generating b_i: 42
+generating b_i: 33
+generating b_i: 5
+generating b_i: 31
+generating b_i: 39
+generating b_i: 49
+generating b_i: 49
+generating b_i: 38
+generating b_i: 38
+generating b_i: 22
+generating b_i: 14
+generating b_i: 7
+generating b_i: 20
+generating b_i: 7
+generating b_i: 17
+generating b_i: 40
+generating b_i: 44
+generating b_i: 49
+generating b_i: 44
+generating b_i: 6
+generating b_i: 12
+generating b_i: 2
+generating b_i: 36
+generating b_i: 6
+generating b_i: 18
+generating b_i: 17
+generating b_i: 0
+generating b_i: 20
+generating b_i: 8
+generating b_i: 29
+generating b_i: 21
+generating b_i: 33
+generating b_i: 2
+generating b_i: 25
+generating b_i: 49
+generating b_i: 7
+generating b_i: 23
+generating b_i: 40
+generating b_i: 45
+generating b_i: 29
+generating b_i: 41
+generating b_i: 12
+generating b_i: 35
+generated b_i: 35, generating a_i: 46
+generated b_i: 35, generating a_i: 25
+a_i: 25, b_i: 35
+Query saved in:
+Grid saved in:
+====================
+13/12/2026 09:22:21 INFO Returned: None
+13/12/2026 09:22:21 INFO - End function: generate_query_helper
+13/12/2026 09:22:21 INFO Returned: None
+13/12/2026 09:22:21 INFO - End function: generate_query
+13/12/2026 09:22:21 INFO ========== Experiment Finished ==========
+
+
+
+Ticks             : 65401259698
+Days              : 0
+Hours             : 1
+Milliseconds      : 125
+Minutes           : 49
+Seconds           : 0
+TotalDays         : 0.0756959024282407
+TotalHours        : 1.81670165827778
+TotalMilliseconds : 6540125.9698
+TotalMinutes      : 109.002099496667
+TotalSeconds      : 6540.1259698
+
+**********************
+Windows PowerShell transcript end
+End time: 20261213221201
+**********************

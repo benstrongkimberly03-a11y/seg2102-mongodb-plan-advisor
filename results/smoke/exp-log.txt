@@ -1,0 +1,85 @@
+10/12/2026 07:49:37 INFO ========== Experiment Starts ==========
+10/12/2026 07:49:37 INFO db
+10/12/2026 07:49:37 INFO ('db_name', 'experiment0')
+10/12/2026 07:49:37 INFO ('dataset_size', '100000')
+10/12/2026 07:49:37 INFO ('connection_string', 'mongodb://localhost/')
+10/12/2026 07:49:37 INFO visual
+10/12/2026 07:49:37 INFO ('granularity', '10')
+10/12/2026 07:49:37 INFO path
+10/12/2026 07:49:37 INFO ('log_file_path', 'exp.log')
+10/12/2026 07:49:37 INFO ('dataset_dir', 'assets/dataset')
+10/12/2026 07:49:37 INFO ('query_dir', 'assets/query')
+10/12/2026 07:49:37 INFO ('grid_dir', 'intermediate-result/grid')
+10/12/2026 07:49:37 INFO ('fig_dir', 'intermediate-result/fig')
+10/12/2026 07:49:37 INFO ('result_dir', 'processed-result')
+10/12/2026 07:49:37 INFO - Enter function: establish_connection
+10/12/2026 07:49:37 INFO Arguments: 'mongodb://localhost/'
+10/12/2026 07:49:37 INFO Returned: MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True)
+10/12/2026 07:49:37 INFO - End function: establish_connection
+10/12/2026 07:49:37 INFO - Enter function: build_db
+10/12/2026 07:49:37 INFO Arguments: client=MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True), db_name='experiment0', collection_name='uniform', distribution='uniform', dataset_size=100000, dataset_dir='assets/dataset'
+10/12/2026 07:49:37 INFO - Enter function: generate_uniform_dataset
+10/12/2026 07:49:37 INFO Arguments: 100000, 'assets/dataset\\uniform_dist.txt'
+10/12/2026 07:49:37 INFO Returned: None
+10/12/2026 07:49:37 INFO - End function: generate_uniform_dataset
+10/12/2026 07:49:37 INFO - Enter function: import_dataset
+10/12/2026 07:49:37 INFO Arguments: Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True), 'experiment0'), 'uniform'), 'assets/dataset\\uniform_dist.txt'
+10/12/2026 07:49:38 INFO Returned: None
+10/12/2026 07:49:38 INFO - End function: import_dataset
+10/12/2026 07:49:38 INFO - Enter function: create_indexes
+10/12/2026 07:49:38 INFO Arguments: Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True), 'experiment0'), 'uniform')
+10/12/2026 07:49:38 INFO Returned: None
+10/12/2026 07:49:38 INFO - End function: create_indexes
+10/12/2026 07:49:38 INFO Returned: None
+10/12/2026 07:49:38 INFO - End function: build_db
+10/12/2026 07:49:38 INFO ========== Experiment Finished ==========
+10/12/2026 07:50:25 INFO ========== Experiment Starts ==========
+10/12/2026 07:50:25 INFO db
+10/12/2026 07:50:25 INFO ('db_name', 'experiment0')
+10/12/2026 07:50:25 INFO ('dataset_size', '100000')
+10/12/2026 07:50:25 INFO ('connection_string', 'mongodb://localhost/')
+10/12/2026 07:50:25 INFO visual
+10/12/2026 07:50:25 INFO ('granularity', '10')
+10/12/2026 07:50:25 INFO path
+10/12/2026 07:50:25 INFO ('log_file_path', 'exp.log')
+10/12/2026 07:50:25 INFO ('dataset_dir', 'assets/dataset')
+10/12/2026 07:50:25 INFO ('query_dir', 'assets/query')
+10/12/2026 07:50:25 INFO ('grid_dir', 'intermediate-result/grid')
+10/12/2026 07:50:25 INFO ('fig_dir', 'intermediate-result/fig')
+10/12/2026 07:50:25 INFO ('result_dir', 'processed-result')
+10/12/2026 07:50:25 INFO - Enter function: establish_connection
+10/12/2026 07:50:25 INFO Arguments: 'mongodb://localhost/'
+10/12/2026 07:50:25 INFO Returned: MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True)
+10/12/2026 07:50:25 INFO - End function: establish_connection
+10/12/2026 07:50:25 INFO - Enter function: generate_query
+10/12/2026 07:50:25 INFO Arguments: collection=Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True), 'experiment0'), 'uniform'), collection_name='uniform', granularity=10, dataset_size=100000, repetition=1, query_dir='assets/query', grid_dir='intermediate-result/grid'
+10/12/2026 07:50:25 INFO - Enter function: generate_query_helper
+10/12/2026 07:50:25 INFO Arguments: '0822da7539d244e3877ed07761f8d567'
+10/12/2026 07:50:34 INFO Returned: None
+10/12/2026 07:50:34 INFO - End function: generate_query_helper
+10/12/2026 07:50:34 INFO Returned: None
+10/12/2026 07:50:34 INFO - End function: generate_query
+10/12/2026 07:50:34 INFO ========== Experiment Finished ==========
+10/12/2026 07:50:44 INFO ========== Experiment Starts ==========
+10/12/2026 07:50:44 INFO db
+10/12/2026 07:50:44 INFO ('db_name', 'experiment0')
+10/12/2026 07:50:44 INFO ('dataset_size', '100000')
+10/12/2026 07:50:44 INFO ('connection_string', 'mongodb://localhost/')
+10/12/2026 07:50:44 INFO visual
+10/12/2026 07:50:44 INFO ('granularity', '10')
+10/12/2026 07:50:44 INFO path
+10/12/2026 07:50:44 INFO ('log_file_path', 'exp.log')
+10/12/2026 07:50:44 INFO ('dataset_dir', 'assets/dataset')
+10/12/2026 07:50:44 INFO ('query_dir', 'assets/query')
+10/12/2026 07:50:44 INFO ('grid_dir', 'intermediate-result/grid')
+10/12/2026 07:50:44 INFO ('fig_dir', 'intermediate-result/fig')
+10/12/2026 07:50:44 INFO ('result_dir', 'processed-result')
+10/12/2026 07:50:44 INFO - Enter function: establish_connection
+10/12/2026 07:50:44 INFO Arguments: 'mongodb://localhost/'
+10/12/2026 07:50:44 INFO Returned: MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True)
+10/12/2026 07:50:44 INFO - End function: establish_connection
+10/12/2026 07:50:44 INFO - Enter function: exec_query
+10/12/2026 07:50:44 INFO Arguments: collection=Collection(Database(MongoClient(host=['localhost:27017'], document_class=dict, tz_aware=False, connect=True), 'experiment0'), 'uniform'), collection_name='uniform', granularity=10, queries=[({'a': {'$gte': 1760, '$lt': 31863}, 'b': {'$gte': 68343, '$lt': 80648}}, 1, 3), ({'a': {'$gte': 40637, '$lt': 63486}, 'b': {'$gte': 69283, '$lt': 79915}}, 1, 2), ({'a': {'$gte': 67860, '$lt': 70719}, 'b': {'$gte': 31251, '$lt': 49439}}, 1, 0), ({'a': {'$gte': 29886, '$lt': 94277}, 'b': {'$gte': 42883, '$lt': 49858}}, 0, 6), ({'a': {'$gte': 6686, '$lt': 81328}, 'b': {'$gte': 14506, '$lt': 82243}}, 6, 7), ({'a': {'$gte': 33359, '$lt': 75865}, 'b': {'$gte': 35486, '$lt': 77751}}, 4, 4), ({'a': {'$gte': 909, '$lt': 86483}, 'b': {'$gte': 4522, '$lt': 89162}}, 8, 8), ({'a': {'$gte': 23763, '$lt': 82126}, 'b': {'$gte': 21242, '$lt': 69194}}, 4, 5), ({'a': {'$gte': 1052, '$lt': 97579}, 'b': {'$gte': 46652, '$lt': 52699}}, 0, 9), ({'a': {'$gte': 13342, '$lt': 85562}, 'b': {'$gte': 6209, '$lt': 87302}}, 8, 7), ({'a': {'$gte': 33012, '$lt': 76989}, 'b': {'$gte': 85449, '$lt': 86367}}, 0, 4), ({'a': {'$gte': 19497, '$lt': 83768}, 'b': {'$gte': 10162, '$lt': 57686}}, 4, 6), ({'a': {'$gte': 7348, '$lt': 91324}, 'b': {'$gte': 4879, '$lt': 98420}}, 9, 8), ({'a': {'$gte': 48095, '$lt': 57318}, 'b': {'$gte': 474, '$lt': 89145}}, 8, 0), ({'a': {'$gte': 13501, '$lt': 91195}, 'b': {'$gte': 4587, '$lt': 22633}}, 1, 7), ({'a': {'$gte': 12239, '$lt': 46781}, 'b': {'$gte': 24047, '$lt': 92727}}, 6, 3), ({'a': {'$gte': 5137, '$lt': 54835}, 'b': {'$gte': 2812, '$lt': 99459}}, 9, 4), ({'a': {'$gte': 9060, '$lt': 16911}, 'b': {'$gte': 1447, '$lt': 99930}}, 9, 0), ({'a': {'$gte': 54043, '$lt': 60900}, 'b': {'$gte': 17634, '$lt': 85776}}, 6, 0), ({'a': {'$gte': 16178, '$lt': 73568}, 'b': {'$gte': 9649, '$lt': 22194}}, 1, 5), ({'a': {'$gte': 312, '$lt': 73433}, 'b': {'$gte': 3703, '$lt': 36533}}, 3, 7), ({'a': {'$gte': 12614, '$lt': 82323}, 'b': {'$gte': 26223, '$lt': 88733}}, 6, 6), ({'a': {'$gte': 2630, '$lt': 51688}, 'b': {'$gte': 62837, '$lt': 76357}}, 1, 4), ({'a': {'$gte': 51591, '$lt': 63867}, 'b': {'$gte': 26332, '$lt': 99207}}, 7, 1), ({'a': {'$gte': 54500, '$lt': 70045}, 'b': {'$gte': 62516, '$lt': 97302}}, 3, 1), ({'a': {'$gte': 26434, '$lt': 68200}, 'b': {'$gte': 38849, '$lt': 68963}}, 3, 4), ({'a': {'$gte': 22334, '$lt': 98424}, 'b': {'$gte': 199, '$lt': 79933}}, 7, 7), ({'a': {'$gte': 6020, '$lt': 72872}, 'b': {'$gte': 22796, '$lt': 93443}}, 7, 6), ({'a': {'$gte': 7628, '$lt': 23860}, 'b': {'$gte': 515, '$lt': 99526}}, 9, 1), ({'a': {'$gte': 13971, '$lt': 45709}, 'b': {'$gte': 39979, '$lt': 99723}}, 5, 3), ({'a': {'$gte': 15219, '$lt': 42693}, 'b': {'$gte': 19124, '$lt': 99704}}, 8, 2), ({'a': {'$gte': 21919, '$lt': 56630}, 'b': {'$gte': 31767, '$lt': 77171}}, 4, 3), ({'a': {'$gte': 6882, '$lt': 87725}, 'b': {'$gte': 5715, '$lt': 78046}}, 7, 8), ({'a': {'$gte': 32609, '$lt': 89544}, 'b': {'$gte': 20044, '$lt': 79690}}, 5, 5), ({'a': {'$gte': 1275, '$lt': 98723}, 'b': {'$gte': 8534, '$lt': 98756}}, 9, 9), ({'a': {'$gte': 35116, '$lt': 99656}, 'b': {'$gte': 14258, '$lt': 98571}}, 8, 6), ({'a': {'$gte': 18682, '$lt': 90215}, 'b': {'$gte': 4974, '$lt': 31225}}, 2, 7), ({'a': {'$gte': 20831, '$lt': 65249}, 'b': {'$gte': 9330, '$lt': 62699}}, 5, 4), ({'a': {'$gte': 42005, '$lt': 95340}, 'b': {'$gte': 6469, '$lt': 94188}}, 8, 5), ({'a': {'$gte': 20516, '$lt': 42070}, 'b': {'$gte': 20491, '$lt': 98016}}, 7, 2), ({'a': {'$gte': 43111, '$lt': 46359}, 'b': {'$gte': 37902, '$lt': 38513}}, 0, 0), ({'a': {'$gte': 58601, '$lt': 88508}, 'b': {'$gte': 56474, '$lt': 97038}}, 4, 2), ({'a': {'$gte': 5063, '$lt': 42991}, 'b': {'$gte': 9722, '$lt': 90645}}, 8, 3), ({'a': {'$gte': 42048, '$lt': 76197}, 'b': {'$gte': 36922, '$lt': 66182}}, 2, 3), ({'a': {'$gte': 7270, '$lt': 98928}, 'b': {'$gte': 16568, '$lt': 59508}}, 4, 9), ({'a': {'$gte': 49444, '$lt': 78785}, 'b': {'$gte': 822, '$lt': 93835}}, 9, 2), ({'a': {'$gte': 34445, '$lt': 67467}, 'b': {'$gte': 55427, '$lt': 93507}}, 3, 3), ({'a': {'$gte': 6255, '$lt': 97114}, 'b': {'$gte': 10027, '$lt': 98371}}, 8, 9), ({'a': {'$gte': 54603, '$lt': 58129}, 'b': {'$gte': 6642, '$lt': 44928}}, 3, 0), ({'a': {'$gte': 39417, '$lt': 99862}, 'b': {'$gte': 3253, '$lt': 97828}}, 9, 6), ({'a': {'$gte': 3, '$lt': 99989}, 'b': {'$gte': 8363, '$lt': 40813}}, 3, 9), ({'a': {'$gte': 11384, '$lt': 89936}, 'b': {'$gte': 368, '$lt': 99482}}, 9, 7), ({'a': {'$gte': 15600, '$lt': 28329}, 'b': {'$gte': 15148, '$lt': 69497}}, 5, 1), ({'a': {'$gte': 40765, '$lt': 77439}, 'b': {'$gte': 4848, '$lt': 97411}}, 9, 3), ({'a': {'$gte': 5989, '$lt': 86465}, 'b': {'$gte': 13718, '$lt': 32134}}, 1, 8), ({'a': {'$gte': 29605, '$lt': 88465}, 'b': {'$gte': 213, '$lt': 99875}}, 9, 5), ({'a': {'$gte': 2964, '$lt': 45693}, 'b': {'$gte': 8253, '$lt': 97810}}, 8, 4), ({'a': {'$gte': 45409, '$lt': 96034}, 'b': {'$gte': 56605, '$lt': 59522}}, 0, 5), ({'a': {'$gte': 146, '$lt': 79479}, 'b': {'$gte': 4532, '$lt': 52380}}, 4, 7), ({'a': {'$gte': 24383, '$lt': 82031}, 'b': {'$gte': 6583, '$lt': 44568}}, 3, 5), ({'a': {'$gte': 50935, '$lt': 99141}, 'b': {'$gte': 14396, '$lt': 81823}}, 6, 4), ({'a': {'$gte': 17439, '$lt': 42090}, 'b': {'$gte': 17114, '$lt': 37756}}, 2, 2), ({'a': {'$gte': 6223, '$lt': 60654}, 'b': {'$gte': 4707, '$lt': 71250}}, 6, 5), ({'a': {'$gte': 7308, '$lt': 27991}, 'b': {'$gte': 66723, '$lt': 68238}}, 0, 2), ({'a': {'$gte': 40063, '$lt': 66068}, 'b': {'$gte': 6954, '$lt': 46264}}, 3, 2), ({'a': {'$gte': 33564, '$lt': 94249}, 'b': {'$gte': 34000, '$lt': 57011}}, 2, 6), ({'a': {'$gte': 17639, '$lt': 98468}, 'b': {'$gte': 54932, '$lt': 87556}}, 3, 8), ({'a': {'$gte': 15812, '$lt': 96690}, 'b': {'$gte': 48508, '$lt': 92077}}, 4, 8), ({'a': {'$gte': 5278, '$lt': 19248}, 'b': {'$gte': 9599, '$lt': 53933}}, 4, 1), ({'a': {'$gte': 2071, '$lt': 82772}, 'b': {'$gte': 69945, '$lt': 98159}}, 2, 8), ({'a': {'$gte': 63431, '$lt': 99420}, 'b': {'$gte': 69761, '$lt': 78519}}, 0, 3), ({'a': {'$gte': 4311, '$lt': 94347}, 'b': {'$gte': 8700, '$lt': 83523}}, 7, 9), ({'a': {'$gte': 45680, '$lt': 70949}, 'b': {'$gte': 4436, '$lt': 70127}}, 6, 2), ({'a': {'$gte': 13255, '$lt': 15350}, 'b': {'$gte': 34918, '$lt': 79826}}, 4, 0), ({'a': {'$gte': 722, '$lt': 28629}, 'b': {'$gte': 20763, '$lt': 71943}}, 5, 2), ({'a': {'$gte': 45182, '$lt': 81999}, 'b': {'$gte': 7057, '$lt': 81731}}, 7, 3), ({'a': {'$gte': 7685, '$lt': 95014}, 'b': {'$gte': 19877, '$lt': 76461}}, 5, 8), ({'a': {'$gte': 13637, '$lt': 79599}, 'b': {'$gte': 41395, '$lt': 79567}}, 3, 6), ({'a': {'$gte': 22102, '$lt': 78896}, 'b': {'$gte': 6099, '$lt': 79078}}, 7, 5), ({'a': {'$gte': 36180, '$lt': 52429}, 'b': {'$gte': 12363, '$lt': 97968}}, 8, 1), ({'a': {'$gte': 61154, '$lt': 76152}, 'b': {'$gte': 3282, '$lt': 16601}}, 1, 1), ({'a': {'$gte': 50329, '$lt': 94738}, 'b': {'$gte': 7097, '$lt': 86855}}, 7, 4), ({'a': {'$gte': 48273, '$lt': 52601}, 'b': {'$gte': 15343, '$lt': 91111}}, 7, 0), ({'a': {'$gte': 136, '$lt': 95654}, 'b': {'$gte': 44010, '$lt': 57513}}, 1, 9), ({'a': {'$gte': 31300, '$lt': 90490}, 'b': {'$gte': 32187, '$lt': 60494}}, 2, 5), ({'a': {'$gte': 24505, '$lt': 24877}, 'b': {'$gte': 57816, '$lt': 77844}}, 2, 0), ({'a': {'$gte': 4249, '$lt': 96736}, 'b': {'$gte': 21040, '$lt': 84049}}, 6, 9), ({'a': {'$gte': 1360, '$lt': 98347}, 'b': {'$gte': 54108, '$lt': 75404}}, 2, 9), ({'a': {'$gte': 3145, '$lt': 21108}, 'b': {'$gte': 19468, '$lt': 85479}}, 6, 1), ({'a': {'$gte': 19948, '$lt': 36545}, 'b': {'$gte': 24038, '$lt': 26583}}, 0, 1), ({'a': {'$gte': 1329, '$lt': 81757}, 'b': {'$gte': 2839, '$lt': 72463}}, 6, 8), ({'a': {'$gte': 39321, '$lt': 85087}, 'b': {'$gte': 72667, '$lt': 99919}}, 2, 4), ({'a': {'$gte': 20374, '$lt': 22399}, 'b': {'$gte': 333, '$lt': 57108}}, 5, 0), ({'a': {'$gte': 24835, '$lt': 41898}, 'b': {'$gte': 38372, '$lt': 60923}}, 2, 1), ({'a': {'$gte': 34883, '$lt': 95607}, 'b': {'$gte': 23237, '$lt': 76114}}, 5, 6), ({'a': {'$gte': 7166, '$lt': 99869}, 'b': {'$gte': 10564, '$lt': 61948}}, 5, 9), ({'a': {'$gte': 65, '$lt': 89684}, 'b': {'$gte': 86507, '$lt': 92504}}, 0, 8), ({'a': {'$gte': 22187, '$lt': 82451}, 'b': {'$gte': 55396, '$lt': 66478}}, 1, 6), ({'a': {'$gte': 3233, '$lt': 75558}, 'b': {'$gte': 45392, '$lt': 52401}}, 0, 7), ({'a': {'$gte': 14600, '$lt': 86970}, 'b': {'$gte': 2598, '$lt': 59178}}, 5, 7)], query_file_name='query_0822da7539d244e3877ed07761f8d567.txt', fig_dir='intermediate-result/fig', grid_dir='intermediate-result/grid'
+10/12/2026 07:51:28 INFO Returned: None
+10/12/2026 07:51:28 INFO - End function: exec_query
+10/12/2026 07:51:28 INFO ========== Experiment Finished ==========
