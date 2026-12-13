@@ -1,0 +1,233 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261214010331
+Username: TOASTER\User
+RunAs User: TOASTER\User
+Configuration Name: 
+Machine: TOASTER (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File advisor\run_all.ps1
+Process ID: 22844
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\advisor_run_transcript.txt
+Started: 12/14/2026 01:03:31
+
+==================== 1. Offline advisor evaluation and ablation ====================
+
+== cover: 5 query sets, 100000 documents
+MongoDB (re-computed): accuracy 75.36%  impact 1.1452
+default: cost model, n=1000, 50 calibration cells    accuracy  97.89% (sd 0.25)  impact 1.0006
+rule: threshold T=0.4 (no calibration)               accuracy  59.51% (sd 0.12)  impact 1.1798
+sample size n=100                                    accuracy  96.76% (sd 0.32)  impact 1.0022
+sample size n=300                                    accuracy  97.47% (sd 0.12)  impact 1.0011
+sample size n=3000                                   accuracy  98.05% (sd 0.17)  impact 1.0005
+sample size n=exact                                  accuracy  98.01% (sd 0.19)  impact 1.0006
+calibration cells=10                                 accuracy  97.87% (sd 0.18)  impact 1.0019
+calibration cells=25                                 accuracy  97.94% (sd 0.23)  impact 1.0006
+calibration cells=100                                accuracy  98.08% (sd 0.14)  impact 1.0005
+calibration cells=500                                accuracy  97.95% (sd 0.09)  impact 1.0005
+no collection scan allowed                           accuracy  96.74% (sd 0.10)  impact 1.0015
+threshold T=0.2                                      accuracy  37.34% (sd 0.17)  impact 1.4580
+threshold T=0.3                                      accuracy  50.18% (sd 0.09)  impact 1.2706
+threshold T=0.5                                      accuracy  63.42% (sd 0.15)  impact 1.1383
+threshold T=0.6                                      accuracy  67.22% (sd 0.22)  impact 1.1224
+threshold T=0.8                                      accuracy  73.11% (sd 0.37)  impact 1.1325
+(15 s)
+
+== both: 5 query sets, 100000 documents
+MongoDB (re-computed): accuracy 59.88%  impact 1.1605
+default: cost model, n=1000, 50 calibration cells    accuracy  98.10% (sd 0.28)  impact 1.0005
+rule: threshold T=0.4 (no calibration)               accuracy  95.34% (sd 0.22)  impact 1.0027
+sample size n=100                                    accuracy  95.87% (sd 0.40)  impact 1.0030
+sample size n=300                                    accuracy  97.34% (sd 0.20)  impact 1.0009
+sample size n=3000                                   accuracy  98.30% (sd 0.24)  impact 1.0004
+sample size n=exact                                  accuracy  98.37% (sd 0.11)  impact 1.0004
+calibration cells=10                                 accuracy  97.97% (sd 0.28)  impact 1.0006
+calibration cells=25                                 accuracy  97.98% (sd 0.30)  impact 1.0005
+calibration cells=100                                accuracy  98.05% (sd 0.29)  impact 1.0006
+calibration cells=500                                accuracy  98.02% (sd 0.13)  impact 1.0006
+no collection scan allowed                           accuracy  59.90% (sd 0.04)  impact 1.1601
+threshold T=0.2                                      accuracy  75.82% (sd 0.16)  impact 1.0702
+threshold T=0.3                                      accuracy  90.80% (sd 0.22)  impact 1.0086
+threshold T=0.5                                      accuracy  84.75% (sd 0.33)  impact 1.0217
+threshold T=0.6                                      accuracy  75.67% (sd 0.11)  impact 1.0548
+threshold T=0.8                                      accuracy  63.78% (sd 0.13)  impact 1.1264
+(13 s)
+
+== single: 5 query sets, 100000 documents
+MongoDB (re-computed): accuracy 37.52%  impact 1.4375
+default: cost model, n=1000, 50 calibration cells    accuracy  98.38% (sd 0.15)  impact 1.0004
+rule: threshold T=0.4 (no calibration)               accuracy  96.59% (sd 0.30)  impact 1.0024
+sample size n=100                                    accuracy  97.83% (sd 0.54)  impact 1.0010
+sample size n=300                                    accuracy  98.23% (sd 0.20)  impact 1.0006
+sample size n=3000                                   accuracy  98.59% (sd 0.05)  impact 1.0004
+sample size n=exact                                  accuracy  98.55% (sd 0.05)  impact 1.0004
+calibration cells=10                                 accuracy  98.43% (sd 0.12)  impact 1.0005
+calibration cells=25                                 accuracy  98.54% (sd 0.11)  impact 1.0004
+calibration cells=100                                accuracy  98.60% (sd 0.11)  impact 1.0004
+calibration cells=500                                accuracy  98.58% (sd 0.07)  impact 1.0004
+no collection scan allowed                           accuracy  37.52% (sd 0.00)  impact 1.4375
+threshold T=0.2                                      accuracy  82.62% (sd 0.09)  impact 1.0529
+threshold T=0.3                                      accuracy  92.68% (sd 0.39)  impact 1.0081
+threshold T=0.5                                      accuracy  86.98% (sd 0.42)  impact 1.0226
+threshold T=0.6                                      accuracy  76.95% (sd 0.62)  impact 1.0657
+threshold T=0.8                                      accuracy  56.85% (sd 0.63)  impact 1.2158
+(12 s)
+
+Saved results\advisor\ablation.csv
+1. Offline advisor evaluation and ablation took 0.7 min
+
+==================== 2. Live check (cover, both, single) ====================
+MongoDB server version: 7.0.50
+Loaded 100000 documents into advisor_dev.uniform in 0.5 s
+
+== Setup: cover  indexes: ['_id_', 'aIdx', 'bIdx', 'coverIdx']
+$sample of 1000 documents: 45.1 ms
+Calibration on 50 queries: 14.6 s  model: {'aIdx': [143.13, 23.11, 0.13], 'bIdx': [139.58, 24.56, -0.09], 'coverIdx': [102.81, -36.81, -0.55], 'COLLSCAN': [39.33, 52.92]}
+  100/1000 queries
+  200/1000 queries
+  300/1000 queries
+  400/1000 queries
+  500/1000 queries
+  600/1000 queries
+  700/1000 queries
+  800/1000 queries
+  900/1000 queries
+  1000/1000 queries
+MongoDB : accuracy 79.2%  impact 1.1065  wall total 48.97 s  p95 132.46 ms
+Advisor : accuracy 96.9%  impact 1.0009  wall total 41.51 s  p95 93.74 ms
+Advice overhead per query: 0.0579 ms
+
+== Setup: both  indexes: ['_id_', 'aIdx', 'bIdx']
+$sample of 1000 documents: 23.7 ms
+Calibration on 50 queries: 13.6 s  model: {'aIdx': [139.66, 27.52, 0.78], 'bIdx': [146.59, 20.74, -1.82], 'COLLSCAN': [46.4, 52.38]}
+  100/1000 queries
+  200/1000 queries
+  300/1000 queries
+  400/1000 queries
+  500/1000 queries
+  600/1000 queries
+  700/1000 queries
+  800/1000 queries
+  900/1000 queries
+  1000/1000 queries
+MongoDB : accuracy 65.1%  impact 1.1133  wall total 64.16 s  p95 154.59 ms
+Advisor : accuracy 96.3%  impact 1.002  wall total 53.55 s  p95 105.0 ms
+Advice overhead per query: 0.0644 ms
+
+== Setup: single  indexes: ['_id_', 'bIdx']
+$sample of 1000 documents: 22.7 ms
+Calibration on 50 queries: 10.7 s  model: {'bIdx': [140.3, 27.57, 0.31], 'COLLSCAN': [37.61, 55.5]}
+  100/1000 queries
+  200/1000 queries
+  300/1000 queries
+  400/1000 queries
+  500/1000 queries
+  600/1000 queries
+  700/1000 queries
+  800/1000 queries
+  900/1000 queries
+  1000/1000 queries
+MongoDB : accuracy 39.5%  impact 1.3784  wall total 88.18 s  p95 170.96 ms
+Advisor : accuracy 96.6%  impact 1.0026  wall total 63.27 s  p95 109.81 ms
+Advice overhead per query: 0.0541 ms
+
+Saved results to C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\advisor_live
+2. Live check (cover, both, single) took 22.2 min
+
+==================== 3. Plan cache and concurrent clients ====================
+MongoDB 7.0.50  setup: both ['_id_', 'aIdx', 'bIdx']
+
+Part A: plan cache (1 client)
+  default_cache_cleared    total   65.10 s   mean   64.82 ms   p95  156.66 ms
+  default_cache_on         total   80.18 s   mean   80.18 ms   p95  168.34 ms
+  advisor                  total   54.21 s   mean   54.21 ms   p95  105.31 ms
+
+Part B: concurrent clients
+  default  1 threads:   12.45 q/s   p50   77.33 ms   p95  167.55 ms
+  advisor  1 threads:   18.56 q/s   p50   54.03 ms   p95  106.11 ms
+  default  2 threads:   24.49 q/s   p50   77.44 ms   p95  170.79 ms
+  advisor  2 threads:   35.67 q/s   p50   55.28 ms   p95  108.69 ms
+  default  4 threads:   44.77 q/s   p50   85.92 ms   p95  184.92 ms
+  advisor  4 threads:   60.45 q/s   p50   64.98 ms   p95  130.35 ms
+  default  8 threads:   62.54 q/s   p50  122.50 ms   p95  265.02 ms
+  advisor  8 threads:   78.64 q/s   p50   97.04 ms   p95  198.25 ms
+
+Saved to C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\cache_concurrency
+3. Plan cache and concurrent clients took 8.2 min
+
+==================== 4. Normal distribution (50x50) ====================
+Generating normal data with 100000 documents...
+MongoDB 7.0.50
+Loaded 100000 documents in 0.6 s
+Indexes: ['_id_', 'aIdx', 'bIdx']
+Cost model: {'aIdx': [141.48, 24.44, 0.27], 'bIdx': [141.7, 26.26, -0.34], 'COLLSCAN': [37.28, 54.17]}
+2500 of 2500 cells reachable with this data
+  250/2500 cells (49 s)
+  500/2500 cells (94 s)
+  750/2500 cells (146 s)
+  1000/2500 cells (206 s)
+  1250/2500 cells (274 s)
+  1500/2500 cells (348 s)
+  1750/2500 cells (428 s)
+  2000/2500 cells (514 s)
+  2250/2500 cells (606 s)
+  2500/2500 cells (703 s)
+
+MongoDB : accuracy 65.36%  impact 1.114  (max 2.0759)
+Advisor : accuracy 96.56%  impact 1.0011  (max 1.1471)
+Collection scan optimal in 848 cells; MongoDB chose it 0 times, advisor 883 times
+Saved to C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\extensions\normal_100000_both  (11.7 min)
+4. Normal distribution (50x50) took 11.9 min
+
+==================== 5. Zipfian distribution (50x50) ====================
+Generating zipfian data with 100000 documents...
+MongoDB 7.0.50
+Loaded 100000 documents in 0.6 s
+Indexes: ['_id_', 'aIdx', 'bIdx']
+Cost model: {'aIdx': [142.1, 23.79, 0.36], 'bIdx': [141.05, 23.68, -0.08], 'COLLSCAN': [37.62, 54.07]}
+2500 of 2500 cells reachable with this data
+  250/2500 cells (48 s)
+  500/2500 cells (93 s)
+  750/2500 cells (146 s)
+  1000/2500 cells (206 s)
+  1250/2500 cells (273 s)
+  1500/2500 cells (347 s)
+  1750/2500 cells (427 s)
+  2000/2500 cells (513 s)
+  2250/2500 cells (605 s)
+  2500/2500 cells (702 s)
+
+MongoDB : accuracy 65.16%  impact 1.1142  (max 1.8276)
+Advisor : accuracy 94.76%  impact 1.0029  (max 1.2619)
+Collection scan optimal in 848 cells; MongoDB chose it 0 times, advisor 889 times
+Saved to C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\extensions\zipfian_100000_both  (11.7 min)
+5. Zipfian distribution (50x50) took 11.8 min
+
+==================== 6. Uniform, 1,000,000 documents (20x20) ====================
+Generating uniform data with 1000000 documents...
+MongoDB 7.0.50
+Loaded 1000000 documents in 5.4 s
+Indexes: ['_id_', 'aIdx', 'bIdx']
+Cost model: {'aIdx': [1760.36, 237.42, 1.23], 'bIdx': [1740.31, 239.3, 2.32], 'COLLSCAN': [380.73, 554.77]}
+400 of 400 cells reachable with this data
+  250/400 cells (777 s)
+
+MongoDB : accuracy 54.5%  impact 1.212  (max 2.1774)
+Advisor : accuracy 96.5%  impact 1.0015  (max 1.1043)
+Collection scan optimal in 178 cells; MongoDB chose it 0 times, advisor 175 times
+Saved to C:\Users\User.DESKTOP-7G0KKSU\mongodb-fptp-paper\results\extensions\uniform_1000000_both  (23.8 min)
+6. Uniform, 1,000,000 documents (20x20) took 23.9 min
+
+All done: 12/14/2026 02:22:02
+**********************
+Windows PowerShell transcript end
+End time: 20261214022202
+**********************

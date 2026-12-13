@@ -1,0 +1,95 @@
+{
+  "server_version": "7.0.50",
+  "setups": {
+    "cover": {
+      "queries": 1000,
+      "sample_ms": 45.1,
+      "calibration_s": 14.62,
+      "cost_model": {
+        "aIdx": [
+          143.13,
+          23.11,
+          0.13
+        ],
+        "bIdx": [
+          139.58,
+          24.56,
+          -0.09
+        ],
+        "coverIdx": [
+          102.81,
+          -36.81,
+          -0.55
+        ],
+        "COLLSCAN": [
+          39.33,
+          52.92
+        ]
+      },
+      "mongo_accuracy": 79.2,
+      "advisor_accuracy": 96.9,
+      "mongo_impact": 1.1065,
+      "advisor_impact": 1.0009,
+      "advice_ms_mean": 0.0579,
+      "wall_default_total_s": 48.97,
+      "wall_advised_total_s": 41.51,
+      "wall_default_p95_ms": 132.46,
+      "wall_advised_p95_ms": 93.74
+    },
+    "both": {
+      "queries": 1000,
+      "sample_ms": 23.7,
+      "calibration_s": 13.63,
+      "cost_model": {
+        "aIdx": [
+          139.66,
+          27.52,
+          0.78
+        ],
+        "bIdx": [
+          146.59,
+          20.74,
+          -1.82
+        ],
+        "COLLSCAN": [
+          46.4,
+          52.38
+        ]
+      },
+      "mongo_accuracy": 65.1,
+      "advisor_accuracy": 96.3,
+      "mongo_impact": 1.1133,
+      "advisor_impact": 1.002,
+      "advice_ms_mean": 0.0644,
+      "wall_default_total_s": 64.16,
+      "wall_advised_total_s": 53.55,
+      "wall_default_p95_ms": 154.59,
+      "wall_advised_p95_ms": 105.0
+    },
+    "single": {
+      "queries": 1000,
+      "sample_ms": 22.69,
+      "calibration_s": 10.7,
+      "cost_model": {
+        "bIdx": [
+          140.3,
+          27.57,
+          0.31
+        ],
+        "COLLSCAN": [
+          37.61,
+          55.5
+        ]
+      },
+      "mongo_accuracy": 39.5,
+      "advisor_accuracy": 96.6,
+      "mongo_impact": 1.3784,
+      "advisor_impact": 1.0026,
+      "advice_ms_mean": 0.0541,
+      "wall_default_total_s": 88.18,
+      "wall_advised_total_s": 63.27,
+      "wall_default_p95_ms": 170.96,
+      "wall_advised_p95_ms": 109.81
+    }
+  }
+}

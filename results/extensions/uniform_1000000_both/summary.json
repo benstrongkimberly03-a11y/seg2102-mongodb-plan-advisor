@@ -1,0 +1,41 @@
+{
+  "dist": "uniform",
+  "size": 1000000,
+  "grid": 20,
+  "setup": "both",
+  "cells_measured": 400,
+  "cells_total": 400,
+  "collscan_optimal": 178,
+  "mongo": {
+    "accuracy": 54.5,
+    "impact": 1.212,
+    "max_impact": 2.1774,
+    "p95_impact": 1.9005,
+    "collscan_chosen": 0
+  },
+  "advisor": {
+    "accuracy": 96.5,
+    "impact": 1.0015,
+    "max_impact": 1.1043,
+    "p95_impact": 1.0,
+    "collscan_chosen": 175
+  },
+  "cost_model": {
+    "aIdx": [
+      1760.36,
+      237.42,
+      1.23
+    ],
+    "bIdx": [
+      1740.31,
+      239.3,
+      2.32
+    ],
+    "COLLSCAN": [
+      380.73,
+      554.77
+    ]
+  },
+  "minutes": 23.8,
+  "server_version": "7.0.50"
+}

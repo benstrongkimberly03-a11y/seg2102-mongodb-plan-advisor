@@ -1,0 +1,41 @@
+{
+  "dist": "zipfian",
+  "size": 100000,
+  "grid": 50,
+  "setup": "both",
+  "cells_measured": 2500,
+  "cells_total": 2500,
+  "collscan_optimal": 848,
+  "mongo": {
+    "accuracy": 65.16,
+    "impact": 1.1142,
+    "max_impact": 1.8276,
+    "p95_impact": 1.5883,
+    "collscan_chosen": 0
+  },
+  "advisor": {
+    "accuracy": 94.76,
+    "impact": 1.0029,
+    "max_impact": 1.2619,
+    "p95_impact": 1.0,
+    "collscan_chosen": 889
+  },
+  "cost_model": {
+    "aIdx": [
+      142.1,
+      23.79,
+      0.36
+    ],
+    "bIdx": [
+      141.05,
+      23.68,
+      -0.08
+    ],
+    "COLLSCAN": [
+      37.62,
+      54.07
+    ]
+  },
+  "minutes": 11.7,
+  "server_version": "7.0.50"
+}
