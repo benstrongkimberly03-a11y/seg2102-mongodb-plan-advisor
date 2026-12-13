@@ -179,6 +179,7 @@ This reads the saved grids and prints the same accuracy and impact factor as in 
 Repetition: the paper describes running each plan 10 times. The code instead runs each forced plan once per query set and repeats through the query sets; we used 5 query sets, as the authors' scripts do.
 
 ## Execution evidence
+Screenshots in screenshots/ were taken on 13–14 Dec 2026 by re-printing the saved results with analyze_result.py. The run timelines (04, 06, 09a) show the original run dates.
 
 - `screenshots/`: screenshots of the setup, each run's output (accuracy, impact factor, run time) and the charts
 - `results/<setup>/exp-log.txt`: the experiment log for each run
