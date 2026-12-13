@@ -1,0 +1,6 @@
+{
+  "rule": "cost",
+  "sample": 1000,
+  "calib": 50,
+  "collscan": true
+}
