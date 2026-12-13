@@ -30,7 +30,7 @@ MongoDB chooses a query plan by racing the candidate plans for a short time ("fi
 Our project has two parts:
 
 1. **Reproduction.** We re-ran the authors' experiment on our own machine to check their finding.
-2. **Selectivity-aware plan advisor** (in progress). A small Python program outside MongoDB that estimates how much data a query will match from a sample and, when that is large, forces a collection scan with `hint()`. No changes to MongoDB's source code.
+2. **Selectivity-aware plan advisor.** A small Python program outside MongoDB. It estimates how much data each range matches from a 1,000-document sample, predicts each plan's time with a cost model calibrated on 50 queries, and forces the cheapest plan with `hint()`, including a collection scan when that is fastest. No changes to MongoDB's source code. Details, scripts and run instructions: [`advisor/README.md`](advisor/README.md).
 
 ## Repository layout
 
@@ -43,7 +43,12 @@ Our project has two parts:
 | `results/both/` | Our full run with indexes on A and B only |
 | `results/single/` | Our full run with an index on B only |
 | `screenshots/` | Screenshots of each run, with outputs and charts |
-| `advisor/` | Our plan advisor *(to be added)* |
+| `advisor/` | Our plan advisor, its evaluation scripts and the analysis notebook |
+| `results/advisor/` | Advisor vs MongoDB on the saved baseline grids, and the ablation |
+| `results/advisor_live/` | Live check of the advisor against MongoDB 7.0.50 |
+| `results/cache_concurrency/` | Plan cache on/off and 1–8 concurrent clients |
+| `results/extensions/` | Normal and zipfian data, and a 1,000,000-document dataset |
+| `results/advisor_run_transcript.txt` | Full console transcript of the advisor runs |
 
 Inside each `results/<setup>/` folder:
 
@@ -56,6 +61,22 @@ Inside each `results/<setup>/` folder:
 | `processed-result/uniform/` | Final grids and the three charts |
 | `exp-log.txt` | The experiment log (renamed from `exp.log`, which `.gitignore` hides) |
 | `run-transcript.txt` | Full terminal transcript (single run) |
+
+## Advisor results (run on the Windows PC, 14 Dec 2026)
+
+| Experiment | MongoDB accuracy | Advisor accuracy | MongoDB impact | Advisor impact |
+| --- | --- | --- | --- | --- |
+| Saved grids, cover | 75.36% | 97.89% | 1.145 | 1.001 |
+| Saved grids, both | 59.88% | 98.10% | 1.161 | 1.001 |
+| Saved grids, single | 37.52% | 98.38% | 1.438 | 1.000 |
+| Live, cover (1,000 queries) | 79.2% | 96.9% | 1.107 | 1.001 |
+| Live, both | 65.1% | 96.3% | 1.113 | 1.002 |
+| Live, single | 39.5% | 96.6% | 1.378 | 1.003 |
+| Normal data, both (50 × 50) | 65.36% | 96.56% | 1.114 | 1.001 |
+| Zipfian data, both (50 × 50) | 65.16% | 94.76% | 1.114 | 1.003 |
+| 1,000,000 documents, both (20 × 20) | 54.5% | 96.5% | 1.212 | 1.002 |
+
+Saved-grid advisor figures are the mean of 5 random seeds. Advice costs about 0.06 ms per query. With the plan cache on, MongoDB's total time for 1,000 queries rose from 65.1 s to 80.2 s; the advisor took 54.2 s. With 1–8 concurrent clients the advisor gave 26–49% more throughput and a lower p95 latency. Full numbers: `advisor/analysis.ipynb`.
 
 ## Our reproduction results
 
